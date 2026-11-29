@@ -1963,7 +1963,7 @@
       "registered": true,
       "registeredAt": 1784393392228,
       "level": 9,
-      "exp": 935,
+      "exp": 945,
       "money": 0,
       "lastClaim": 0,
       "lastDaily": 0,
@@ -34406,7 +34406,7 @@
       "premiumTime": 0
     },
     "6283131915648@s.whatsapp.net": {
-      "exp": 0,
+      "exp": 10,
       "level": 1,
       "role": "",
       "money": 10000,
@@ -50366,7 +50366,7 @@
       "premiumTime": 0
     },
     "6281399533396@s.whatsapp.net": {
-      "exp": 0,
+      "exp": 5,
       "level": 1,
       "money": 0,
       "role": "🌱 Pemula",
@@ -54534,14 +54534,14 @@
     "120363424500869491@g.us": {
       "stats": {
         "daily": {
-          "6285864580922@s.whatsapp.net": 64,
+          "6285864580922@s.whatsapp.net": 69,
           "6285823377064@s.whatsapp.net": 1,
           "6285748849506@s.whatsapp.net": 10,
           "6285752565003@s.whatsapp.net": 5,
           "6285850477521@s.whatsapp.net": 1,
           "6285697454675@s.whatsapp.net": 30,
           "628884537313@s.whatsapp.net": 16,
-          "6281396229094@s.whatsapp.net": 34,
+          "6281396229094@s.whatsapp.net": 36,
           "6282164602573@s.whatsapp.net": 10,
           "628987505304@s.whatsapp.net": 16,
           "6281542425742@s.whatsapp.net": 14,
@@ -54576,14 +54576,14 @@
           "6285388353387@s.whatsapp.net": 2
         },
         "weekly": {
-          "6285864580922@s.whatsapp.net": 64,
+          "6285864580922@s.whatsapp.net": 69,
           "6285823377064@s.whatsapp.net": 1,
           "6285748849506@s.whatsapp.net": 10,
           "6285752565003@s.whatsapp.net": 5,
           "6285850477521@s.whatsapp.net": 1,
           "6285697454675@s.whatsapp.net": 30,
           "628884537313@s.whatsapp.net": 16,
-          "6281396229094@s.whatsapp.net": 34,
+          "6281396229094@s.whatsapp.net": 36,
           "6282164602573@s.whatsapp.net": 10,
           "628987505304@s.whatsapp.net": 16,
           "6281542425742@s.whatsapp.net": 14,
@@ -54710,14 +54710,14 @@
     "120363428629625130@g.us": {
       "stats": {
         "daily": {
-          "6282135318890@s.whatsapp.net": 14,
-          "6281399533396@s.whatsapp.net": 40,
-          "6283131915648@s.whatsapp.net": 26
+          "6282135318890@s.whatsapp.net": 17,
+          "6281399533396@s.whatsapp.net": 41,
+          "6283131915648@s.whatsapp.net": 30
         },
         "weekly": {
-          "6282135318890@s.whatsapp.net": 14,
-          "6281399533396@s.whatsapp.net": 40,
-          "6283131915648@s.whatsapp.net": 26
+          "6282135318890@s.whatsapp.net": 17,
+          "6281399533396@s.whatsapp.net": 41,
+          "6283131915648@s.whatsapp.net": 30
         }
       },
       "welcome": false,
