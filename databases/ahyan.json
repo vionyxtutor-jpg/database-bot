@@ -1963,7 +1963,7 @@
       "registered": true,
       "registeredAt": 1784393392228,
       "level": 9,
-      "exp": 970,
+      "exp": 980,
       "money": 0,
       "lastClaim": 0,
       "lastDaily": 0,
@@ -51221,7 +51221,7 @@
       "mute": false,
       "stats": {
         "daily": {
-          "6282135318890@s.whatsapp.net": 3633,
+          "6282135318890@s.whatsapp.net": 3635,
           "6285147519536@s.whatsapp.net": 4119,
           "6289676902300@s.whatsapp.net": 2583,
           "6285602531403@s.whatsapp.net": 608,
@@ -51249,7 +51249,7 @@
           "6282227481004@s.whatsapp.net": 2
         },
         "weekly": {
-          "6282135318890@s.whatsapp.net": 3633,
+          "6282135318890@s.whatsapp.net": 3635,
           "6285147519536@s.whatsapp.net": 4119,
           "6289676902300@s.whatsapp.net": 2583,
           "6285602531403@s.whatsapp.net": 608,
@@ -55148,14 +55148,14 @@
     "120363428629625130@g.us": {
       "stats": {
         "daily": {
-          "6282135318890@s.whatsapp.net": 53,
-          "6281399533396@s.whatsapp.net": 75,
+          "6282135318890@s.whatsapp.net": 56,
+          "6281399533396@s.whatsapp.net": 76,
           "6283131915648@s.whatsapp.net": 57,
           "6285182460184@s.whatsapp.net": 8
         },
         "weekly": {
-          "6282135318890@s.whatsapp.net": 53,
-          "6281399533396@s.whatsapp.net": 75,
+          "6282135318890@s.whatsapp.net": 56,
+          "6281399533396@s.whatsapp.net": 76,
           "6283131915648@s.whatsapp.net": 57,
           "6285182460184@s.whatsapp.net": 8
         }
