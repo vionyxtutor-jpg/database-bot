@@ -1963,7 +1963,7 @@
       "registered": true,
       "registeredAt": 1784393392228,
       "level": 9,
-      "exp": 860,
+      "exp": 875,
       "money": 0,
       "lastClaim": 0,
       "lastDaily": 0,
@@ -50381,7 +50381,7 @@
       "mute": false,
       "stats": {
         "daily": {
-          "6282135318890@s.whatsapp.net": 3594,
+          "6282135318890@s.whatsapp.net": 3595,
           "6285147519536@s.whatsapp.net": 4099,
           "6289676902300@s.whatsapp.net": 2566,
           "6285602531403@s.whatsapp.net": 608,
@@ -50409,7 +50409,7 @@
           "6282227481004@s.whatsapp.net": 2
         },
         "weekly": {
-          "6282135318890@s.whatsapp.net": 3594,
+          "6282135318890@s.whatsapp.net": 3595,
           "6285147519536@s.whatsapp.net": 4099,
           "6289676902300@s.whatsapp.net": 2566,
           "6285602531403@s.whatsapp.net": 608,
@@ -54284,6 +54284,34 @@
       "antitagswkick": false,
       "blacklist": [],
       "warn": {}
+    },
+    "120363428629625130@g.us": {
+      "stats": {
+        "daily": {
+          "6282135318890@s.whatsapp.net": 3
+        },
+        "weekly": {
+          "6282135318890@s.whatsapp.net": 3
+        }
+      },
+      "welcome": false,
+      "goodbye": false,
+      "mute": false,
+      "autoclose": false,
+      "closeTime": null,
+      "openTime": null,
+      "afk": {},
+      "antisticker": false,
+      "antimediapic": false,
+      "antimediavid": false,
+      "antivoice": false,
+      "antidocument": false,
+      "antiviewonce": false,
+      "antitoxic": false,
+      "antitagsw": false,
+      "antitagswkick": false,
+      "blacklist": [],
+      "warn": {}
     }
   },
   "antilink": {
@@ -54348,6 +54376,16 @@
       "all": false
     },
     "120363282926405619@g.us": {
+      "gc": false,
+      "ch": false,
+      "ig": false,
+      "tg": false,
+      "tw": false,
+      "tt": false,
+      "fb": false,
+      "all": false
+    },
+    "120363428629625130@g.us": {
       "gc": false,
       "ch": false,
       "ig": false,
