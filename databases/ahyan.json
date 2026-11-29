@@ -40286,7 +40286,7 @@
       "premiumTime": 0
     },
     "6282298134538@s.whatsapp.net": {
-      "exp": 0,
+      "exp": 5,
       "level": 1,
       "money": 0,
       "role": "🌱 Pemula",
@@ -54969,7 +54969,7 @@
           "6283187758577@s.whatsapp.net": 74,
           "6283153232456@s.whatsapp.net": 1,
           "6285812802660@s.whatsapp.net": 1,
-          "6282298134538@s.whatsapp.net": 37,
+          "6282298134538@s.whatsapp.net": 38,
           "6281316047292@s.whatsapp.net": 6,
           "6285282028881@s.whatsapp.net": 1,
           "6287791990667@s.whatsapp.net": 20,
@@ -55012,7 +55012,7 @@
           "6283187758577@s.whatsapp.net": 74,
           "6283153232456@s.whatsapp.net": 1,
           "6285812802660@s.whatsapp.net": 1,
-          "6282298134538@s.whatsapp.net": 37,
+          "6282298134538@s.whatsapp.net": 38,
           "6281316047292@s.whatsapp.net": 6,
           "6285282028881@s.whatsapp.net": 1,
           "6287791990667@s.whatsapp.net": 20,
@@ -55054,6 +55054,10 @@
         "6283187758577@s.whatsapp.net": {
           "time": 1795960885720,
           "reason": "sleep"
+        },
+        "6282298134538@s.whatsapp.net": {
+          "time": 1795961569164,
+          "reason": "mo epep"
         }
       },
       "antisticker": false,
