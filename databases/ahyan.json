@@ -34406,7 +34406,7 @@
       "premiumTime": 0
     },
     "6283131915648@s.whatsapp.net": {
-      "exp": 75,
+      "exp": 130,
       "level": 1,
       "role": "",
       "money": 10000,
@@ -50366,7 +50366,7 @@
       "premiumTime": 0
     },
     "6281399533396@s.whatsapp.net": {
-      "exp": 35,
+      "exp": 45,
       "level": 1,
       "money": 0,
       "role": "🌱 Pemula",
@@ -51434,7 +51434,7 @@
           "6282135318890@s.whatsapp.net": 3690,
           "6285147519536@s.whatsapp.net": 4123,
           "6289676902300@s.whatsapp.net": 2584,
-          "6285602531403@s.whatsapp.net": 608,
+          "6285602531403@s.whatsapp.net": 609,
           "6285123770812@s.whatsapp.net": 713,
           "6285147584736@s.whatsapp.net": 896,
           "6285881858491@s.whatsapp.net": 274,
@@ -51462,7 +51462,7 @@
           "6282135318890@s.whatsapp.net": 3690,
           "6285147519536@s.whatsapp.net": 4123,
           "6289676902300@s.whatsapp.net": 2584,
-          "6285602531403@s.whatsapp.net": 608,
+          "6285602531403@s.whatsapp.net": 609,
           "6285123770812@s.whatsapp.net": 713,
           "6285147584736@s.whatsapp.net": 896,
           "6285881858491@s.whatsapp.net": 274,
@@ -55351,16 +55351,16 @@
       "stats": {
         "daily": {
           "6282135318890@s.whatsapp.net": 97,
-          "6281399533396@s.whatsapp.net": 123,
-          "6283131915648@s.whatsapp.net": 75,
-          "6285182460184@s.whatsapp.net": 30,
+          "6281399533396@s.whatsapp.net": 130,
+          "6283131915648@s.whatsapp.net": 91,
+          "6285182460184@s.whatsapp.net": 41,
           "6287840679365@s.whatsapp.net": 2
         },
         "weekly": {
           "6282135318890@s.whatsapp.net": 97,
-          "6281399533396@s.whatsapp.net": 123,
-          "6283131915648@s.whatsapp.net": 75,
-          "6285182460184@s.whatsapp.net": 30,
+          "6281399533396@s.whatsapp.net": 130,
+          "6283131915648@s.whatsapp.net": 91,
+          "6285182460184@s.whatsapp.net": 41,
           "6287840679365@s.whatsapp.net": 2
         }
       },
