@@ -39215,7 +39215,7 @@
       "premiumTime": 0
     },
     "628987505304@s.whatsapp.net": {
-      "exp": 0,
+      "exp": 5,
       "level": 1,
       "money": 0,
       "role": "🌱 Pemula",
@@ -55782,7 +55782,7 @@
           "628884537313@s.whatsapp.net": 28,
           "6281396229094@s.whatsapp.net": 40,
           "6282164602573@s.whatsapp.net": 11,
-          "628987505304@s.whatsapp.net": 27,
+          "628987505304@s.whatsapp.net": 28,
           "6281542425742@s.whatsapp.net": 15,
           "6281545662106@s.whatsapp.net": 48,
           "6283187758577@s.whatsapp.net": 84,
@@ -55827,7 +55827,7 @@
           "628884537313@s.whatsapp.net": 28,
           "6281396229094@s.whatsapp.net": 40,
           "6282164602573@s.whatsapp.net": 11,
-          "628987505304@s.whatsapp.net": 27,
+          "628987505304@s.whatsapp.net": 28,
           "6281542425742@s.whatsapp.net": 15,
           "6281545662106@s.whatsapp.net": 48,
           "6283187758577@s.whatsapp.net": 84,
@@ -55881,6 +55881,10 @@
         "6283187758577@s.whatsapp.net": {
           "time": 1796039606317,
           "reason": "blek kloper"
+        },
+        "628987505304@s.whatsapp.net": {
+          "time": 1796040068408,
+          "reason": "molor"
         }
       },
       "antisticker": false,
@@ -55901,7 +55905,7 @@
     "120363282926405619@g.us": {
       "stats": {
         "daily": {
-          "6287792204524@s.whatsapp.net": 78,
+          "6287792204524@s.whatsapp.net": 79,
           "6282135318890@s.whatsapp.net": 8,
           "6281919014675@s.whatsapp.net": 6,
           "62881025705375@s.whatsapp.net": 134,
@@ -55916,12 +55920,12 @@
           "6287815088880@s.whatsapp.net": 34,
           "6285745133004@s.whatsapp.net": 2,
           "6281917777264@s.whatsapp.net": 1,
-          "62859106601177@s.whatsapp.net": 114,
+          "62859106601177@s.whatsapp.net": 115,
           "6289527244841@s.whatsapp.net": 12,
           "6285714330759@s.whatsapp.net": 14
         },
         "weekly": {
-          "6287792204524@s.whatsapp.net": 78,
+          "6287792204524@s.whatsapp.net": 79,
           "6282135318890@s.whatsapp.net": 8,
           "6281919014675@s.whatsapp.net": 6,
           "62881025705375@s.whatsapp.net": 134,
@@ -55936,7 +55940,7 @@
           "6287815088880@s.whatsapp.net": 34,
           "6285745133004@s.whatsapp.net": 2,
           "6281917777264@s.whatsapp.net": 1,
-          "62859106601177@s.whatsapp.net": 114,
+          "62859106601177@s.whatsapp.net": 115,
           "6289527244841@s.whatsapp.net": 12,
           "6285714330759@s.whatsapp.net": 14
         }
