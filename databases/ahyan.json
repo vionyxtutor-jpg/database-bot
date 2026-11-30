@@ -1963,7 +1963,7 @@
       "registered": true,
       "registeredAt": 1784393392228,
       "level": 9,
-      "exp": 1255,
+      "exp": 1270,
       "money": 0,
       "lastClaim": 0,
       "lastDaily": 0,
@@ -55774,17 +55774,17 @@
     "120363428629625130@g.us": {
       "stats": {
         "daily": {
-          "6282135318890@s.whatsapp.net": 139,
+          "6282135318890@s.whatsapp.net": 145,
           "6281399533396@s.whatsapp.net": 161,
-          "6283131915648@s.whatsapp.net": 131,
-          "6285182460184@s.whatsapp.net": 69,
+          "6283131915648@s.whatsapp.net": 136,
+          "6285182460184@s.whatsapp.net": 73,
           "6287840679365@s.whatsapp.net": 2
         },
         "weekly": {
-          "6282135318890@s.whatsapp.net": 139,
+          "6282135318890@s.whatsapp.net": 145,
           "6281399533396@s.whatsapp.net": 161,
-          "6283131915648@s.whatsapp.net": 131,
-          "6285182460184@s.whatsapp.net": 69,
+          "6283131915648@s.whatsapp.net": 136,
+          "6285182460184@s.whatsapp.net": 73,
           "6287840679365@s.whatsapp.net": 2
         }
       },
