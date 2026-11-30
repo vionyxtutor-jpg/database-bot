@@ -44045,7 +44045,7 @@
       "premiumTime": 0
     },
     "628214491020@s.whatsapp.net": {
-      "exp": 65,
+      "exp": 85,
       "level": 1,
       "money": 0,
       "role": "🌱 Pemula",
@@ -56125,7 +56125,7 @@
           "6282135318890@s.whatsapp.net": 8,
           "6281919014675@s.whatsapp.net": 6,
           "62881025705375@s.whatsapp.net": 134,
-          "628214491020@s.whatsapp.net": 109,
+          "628214491020@s.whatsapp.net": 116,
           "6282364936130@s.whatsapp.net": 97,
           "6285956654062@s.whatsapp.net": 80,
           "628876877390@s.whatsapp.net": 29,
@@ -56136,7 +56136,7 @@
           "6287815088880@s.whatsapp.net": 34,
           "6285745133004@s.whatsapp.net": 2,
           "6281917777264@s.whatsapp.net": 1,
-          "62859106601177@s.whatsapp.net": 148,
+          "62859106601177@s.whatsapp.net": 150,
           "6289527244841@s.whatsapp.net": 12,
           "6285714330759@s.whatsapp.net": 14
         },
@@ -56145,7 +56145,7 @@
           "6282135318890@s.whatsapp.net": 8,
           "6281919014675@s.whatsapp.net": 6,
           "62881025705375@s.whatsapp.net": 134,
-          "628214491020@s.whatsapp.net": 109,
+          "628214491020@s.whatsapp.net": 116,
           "6282364936130@s.whatsapp.net": 97,
           "6285956654062@s.whatsapp.net": 80,
           "628876877390@s.whatsapp.net": 29,
@@ -56156,7 +56156,7 @@
           "6287815088880@s.whatsapp.net": 34,
           "6285745133004@s.whatsapp.net": 2,
           "6281917777264@s.whatsapp.net": 1,
-          "62859106601177@s.whatsapp.net": 148,
+          "62859106601177@s.whatsapp.net": 150,
           "6289527244841@s.whatsapp.net": 12,
           "6285714330759@s.whatsapp.net": 14
         }
@@ -56178,7 +56178,8 @@
       "antitagsw": false,
       "antitagswkick": false,
       "blacklist": [],
-      "warn": {}
+      "warn": {},
+      "welcomeText": "setwelcome \nname :\numur :\naskot :\njangan bisu"
     },
     "120363428629625130@g.us": {
       "stats": {
