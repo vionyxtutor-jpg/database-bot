@@ -1,7 +1,7 @@
 {
   "users": {
     "6282135318890@s.whatsapp.net": {
-      "exp": 135,
+      "exp": 150,
       "level": 1,
       "money": 0,
       "role": "🌱 Pemula",
@@ -14476,7 +14476,7 @@
           "6285703132412@s.whatsapp.net": 1,
           "6281554348137@s.whatsapp.net": 1,
           "6289668043569@s.whatsapp.net": 2,
-          "6282135318890@s.whatsapp.net": 2,
+          "6282135318890@s.whatsapp.net": 6,
           "628212154473@s.whatsapp.net": 1
         },
         "weekly": {
@@ -14531,7 +14531,7 @@
           "6285703132412@s.whatsapp.net": 1,
           "6281554348137@s.whatsapp.net": 1,
           "6289668043569@s.whatsapp.net": 2,
-          "6282135318890@s.whatsapp.net": 2,
+          "6282135318890@s.whatsapp.net": 6,
           "628212154473@s.whatsapp.net": 1
         }
       },
@@ -14607,7 +14607,14 @@
       "all": false
     }
   },
-  "sewa": [],
+  "sewa": [
+    {
+      "id": "120363409252486784@g.us",
+      "start": 1796298637692,
+      "expired": 1801482637692,
+      "botId": "6285136569028"
+    }
+  ],
   "premium": [],
   "_sewaMigrated": true,
   "_premiumMigrated": true,
