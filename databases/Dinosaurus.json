@@ -1,7 +1,7 @@
 {
   "users": {
     "6282135318890@s.whatsapp.net": {
-      "exp": 290,
+      "exp": 295,
       "level": 1,
       "money": 0,
       "role": "🌱 Pemula",
@@ -14911,7 +14911,7 @@
       "premiumTime": 0
     },
     "6287772691567@s.whatsapp.net": {
-      "exp": 55,
+      "exp": 75,
       "level": 1,
       "money": 0,
       "role": "🌱 Pemula",
@@ -15163,24 +15163,24 @@
     "120363193693403408@g.us": {
       "stats": {
         "daily": {
-          "6282135318890@s.whatsapp.net": 67,
+          "6282135318890@s.whatsapp.net": 69,
           "6283863456744@s.whatsapp.net": 1,
           "6285859709187@s.whatsapp.net": 1,
           "6288242074360@s.whatsapp.net": 56,
           "62895341046071@s.whatsapp.net": 7,
           "6289525830000@s.whatsapp.net": 7,
-          "6282230098309@s.whatsapp.net": 7,
-          "6287772691567@s.whatsapp.net": 27
+          "6282230098309@s.whatsapp.net": 8,
+          "6287772691567@s.whatsapp.net": 32
         },
         "weekly": {
-          "6282135318890@s.whatsapp.net": 67,
+          "6282135318890@s.whatsapp.net": 69,
           "6283863456744@s.whatsapp.net": 1,
           "6285859709187@s.whatsapp.net": 1,
           "6288242074360@s.whatsapp.net": 56,
           "62895341046071@s.whatsapp.net": 7,
           "6289525830000@s.whatsapp.net": 7,
-          "6282230098309@s.whatsapp.net": 7,
-          "6287772691567@s.whatsapp.net": 27
+          "6282230098309@s.whatsapp.net": 8,
+          "6287772691567@s.whatsapp.net": 32
         }
       },
       "welcome": false,
