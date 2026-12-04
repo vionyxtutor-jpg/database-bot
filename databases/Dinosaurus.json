@@ -26881,7 +26881,7 @@
       "premiumTime": 0
     },
     "628131665959@s.whatsapp.net": {
-      "exp": 45,
+      "exp": 50,
       "level": 1,
       "money": 0,
       "role": "🌱 Pemula",
@@ -30471,7 +30471,7 @@
           "6285645437323@s.whatsapp.net": 5,
           "6281259552791@s.whatsapp.net": 1,
           "60138475378@s.whatsapp.net": 1,
-          "628131665959@s.whatsapp.net": 79,
+          "628131665959@s.whatsapp.net": 81,
           "6285647404015@s.whatsapp.net": 2,
           "6283136785328@s.whatsapp.net": 31,
           "6285189409462@s.whatsapp.net": 1,
@@ -30481,7 +30481,7 @@
           "6282352856584@s.whatsapp.net": 1,
           "62882003183643@s.whatsapp.net": 1,
           "6288975460532@s.whatsapp.net": 11,
-          "6282183421534@s.whatsapp.net": 5,
+          "6282183421534@s.whatsapp.net": 6,
           "6289675378268@s.whatsapp.net": 1,
           "6285194604874@s.whatsapp.net": 1
         },
@@ -30560,7 +30560,7 @@
           "6285645437323@s.whatsapp.net": 5,
           "6281259552791@s.whatsapp.net": 1,
           "60138475378@s.whatsapp.net": 1,
-          "628131665959@s.whatsapp.net": 79,
+          "628131665959@s.whatsapp.net": 81,
           "6285647404015@s.whatsapp.net": 2,
           "6283136785328@s.whatsapp.net": 31,
           "6285189409462@s.whatsapp.net": 1,
@@ -30570,7 +30570,7 @@
           "6282352856584@s.whatsapp.net": 1,
           "62882003183643@s.whatsapp.net": 1,
           "6288975460532@s.whatsapp.net": 11,
-          "6282183421534@s.whatsapp.net": 5,
+          "6282183421534@s.whatsapp.net": 6,
           "6289675378268@s.whatsapp.net": 1,
           "6285194604874@s.whatsapp.net": 1
         }
@@ -30592,7 +30592,9 @@
       "antitagsw": false,
       "antitagswkick": false,
       "blacklist": [],
-      "warn": {},
+      "warn": {
+        "6282183421534@s.whatsapp.net": 1
+      },
       "welcomeText": "┏━━━°❀•°━━━┓\n 🌷 *_KARTU INTRO_* 🌷\n┗━━━°❀•°━━━┛\n\n♡ Nama :\n♡ Nama ML :\n♡ Umur :\n♡ Role :\n♡ Rank :\n♡ Rank Tertinggi :\n♡ Asal Kota :\n♡ Gender :\n\n⋆𐙚₊˚\n Selamat datang yaa! 🤍\nJangan sungkan buat ngajak mabar.\n *_Semoga selalu win streak terus!_* 🏆✨ \n@user",
       "byeText": "Good bye @User \nTerimakasih telah menjadi bagian dari MLBB Community"
     },
