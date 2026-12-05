@@ -9231,7 +9231,14 @@
       "totalMulung": 0,
       "totalCook": 0,
       "premium": false,
-      "premiumTime": 0
+      "premiumTime": 0,
+      "lastRegen": 1796433566205,
+      "lastDungeon": 0,
+      "lastDuel": 0,
+      "lastCrimeAt": 0,
+      "crimeBounty": 0,
+      "gameWinsToday": 0,
+      "gameWinsDate": ""
     },
     "6281994522056@s.whatsapp.net": {
       "exp": 0,
@@ -91597,7 +91604,7 @@
           "6285773227302@s.whatsapp.net": 8,
           "6283125090997@s.whatsapp.net": 43,
           "628216548847@s.whatsapp.net": 2,
-          "6285821317576@s.whatsapp.net": 3,
+          "6285821317576@s.whatsapp.net": 4,
           "6281994522056@s.whatsapp.net": 2,
           "628164212301@s.whatsapp.net": 2,
           "62881026008754@s.whatsapp.net": 2,
@@ -91966,7 +91973,7 @@
           "6285773227302@s.whatsapp.net": 8,
           "6283125090997@s.whatsapp.net": 43,
           "628216548847@s.whatsapp.net": 2,
-          "6285821317576@s.whatsapp.net": 3,
+          "6285821317576@s.whatsapp.net": 4,
           "6281994522056@s.whatsapp.net": 2,
           "628164212301@s.whatsapp.net": 2,
           "62881026008754@s.whatsapp.net": 2,
