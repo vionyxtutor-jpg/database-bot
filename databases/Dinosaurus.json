@@ -1,7 +1,7 @@
 {
   "users": {
     "6282135318890@s.whatsapp.net": {
-      "exp": 973373,
+      "exp": 973378,
       "level": 11,
       "money": 3805203,
       "role": "🔥 Ksatria",
@@ -209,7 +209,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1796455540605,
+      "lastRegen": 1796455874021,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -96450,11 +96450,11 @@
     "120363413667026810@g.us": {
       "stats": {
         "daily": {
-          "6282135318890@s.whatsapp.net": 10,
+          "6282135318890@s.whatsapp.net": 11,
           "6281327928746@s.whatsapp.net": 4
         },
         "weekly": {
-          "6282135318890@s.whatsapp.net": 10,
+          "6282135318890@s.whatsapp.net": 11,
           "6281327928746@s.whatsapp.net": 4
         }
       },
