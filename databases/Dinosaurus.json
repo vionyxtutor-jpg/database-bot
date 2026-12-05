@@ -1,7 +1,7 @@
 {
   "users": {
     "6282135318890@s.whatsapp.net": {
-      "exp": 973383,
+      "exp": 973403,
       "level": 11,
       "money": 3805203,
       "role": "🔥 Ksatria",
@@ -21698,7 +21698,14 @@
       "totalMulung": 0,
       "totalCook": 0,
       "premium": false,
-      "premiumTime": 0
+      "premiumTime": 0,
+      "lastRegen": 1796469430513,
+      "lastDungeon": 0,
+      "lastDuel": 0,
+      "lastCrimeAt": 0,
+      "crimeBounty": 0,
+      "gameWinsToday": 0,
+      "gameWinsDate": ""
     },
     "6285182141095@s.whatsapp.net": {
       "exp": 0,
@@ -26880,7 +26887,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1796423473508,
+      "lastRegen": 1796469454555,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -95226,7 +95233,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1796455811982,
+      "lastRegen": 1796469358794,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -96316,7 +96323,7 @@
           "6282241406159@s.whatsapp.net": 234,
           "62895322824026@s.whatsapp.net": 105,
           "6285645437323@s.whatsapp.net": 9,
-          "6281259552791@s.whatsapp.net": 2,
+          "6281259552791@s.whatsapp.net": 3,
           "60138475378@s.whatsapp.net": 4,
           "628131665959@s.whatsapp.net": 98,
           "6285647404015@s.whatsapp.net": 3,
@@ -96703,7 +96710,7 @@
           "6282241406159@s.whatsapp.net": 234,
           "62895322824026@s.whatsapp.net": 105,
           "6285645437323@s.whatsapp.net": 9,
-          "6281259552791@s.whatsapp.net": 2,
+          "6281259552791@s.whatsapp.net": 3,
           "60138475378@s.whatsapp.net": 4,
           "628131665959@s.whatsapp.net": 98,
           "6285647404015@s.whatsapp.net": 3,
@@ -97066,7 +97073,7 @@
           "6282184014129@s.whatsapp.net": 1,
           "6282164602573@s.whatsapp.net": 2,
           "6285850477521@s.whatsapp.net": 1,
-          "6281545662106@s.whatsapp.net": 14,
+          "6281545662106@s.whatsapp.net": 16,
           "6285182141095@s.whatsapp.net": 1,
           "628987505304@s.whatsapp.net": 3,
           "6282298134538@s.whatsapp.net": 1,
@@ -97097,7 +97104,7 @@
           "6282184014129@s.whatsapp.net": 1,
           "6282164602573@s.whatsapp.net": 2,
           "6285850477521@s.whatsapp.net": 1,
-          "6281545662106@s.whatsapp.net": 14,
+          "6281545662106@s.whatsapp.net": 16,
           "6285182141095@s.whatsapp.net": 1,
           "628987505304@s.whatsapp.net": 3,
           "6282298134538@s.whatsapp.net": 1,
@@ -97133,12 +97140,12 @@
     "120363413667026810@g.us": {
       "stats": {
         "daily": {
-          "6282135318890@s.whatsapp.net": 14,
-          "6281327928746@s.whatsapp.net": 6
+          "6282135318890@s.whatsapp.net": 22,
+          "6281327928746@s.whatsapp.net": 10
         },
         "weekly": {
-          "6282135318890@s.whatsapp.net": 14,
-          "6281327928746@s.whatsapp.net": 6
+          "6282135318890@s.whatsapp.net": 22,
+          "6281327928746@s.whatsapp.net": 10
         }
       },
       "welcome": false,
