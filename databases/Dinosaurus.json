@@ -7293,7 +7293,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1796486118310,
+      "lastRegen": 1796488713031,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -100223,7 +100223,7 @@
           "6281938240903@s.whatsapp.net": 3,
           "6282220415982@s.whatsapp.net": 3,
           "6285880198915@s.whatsapp.net": 1,
-          "62895340196345@s.whatsapp.net": 167,
+          "62895340196345@s.whatsapp.net": 168,
           "6281228181707@s.whatsapp.net": 3,
           "6285385610714@s.whatsapp.net": 7,
           "6285775015603@s.whatsapp.net": 1,
@@ -100625,7 +100625,7 @@
           "6281938240903@s.whatsapp.net": 3,
           "6282220415982@s.whatsapp.net": 3,
           "6285880198915@s.whatsapp.net": 1,
-          "62895340196345@s.whatsapp.net": 167,
+          "62895340196345@s.whatsapp.net": 168,
           "6281228181707@s.whatsapp.net": 3,
           "6285385610714@s.whatsapp.net": 7,
           "6285775015603@s.whatsapp.net": 1,
@@ -101017,10 +101017,6 @@
       "closeTime": "22:00",
       "openTime": "05:00",
       "afk": {
-        "62895340196345@s.whatsapp.net": {
-          "time": 1796486158293,
-          "reason": "lgi main"
-        },
         "6285359492615@s.whatsapp.net": {
           "time": 1796486217758,
           "reason": "malas"
