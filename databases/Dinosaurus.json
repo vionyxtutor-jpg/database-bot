@@ -13371,7 +13371,7 @@
       "gameWinsDate": ""
     },
     "6285359492615@s.whatsapp.net": {
-      "exp": 10,
+      "exp": 15,
       "level": 1,
       "money": 0,
       "role": "🌱 Pemula",
@@ -13579,7 +13579,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1796486135408,
+      "lastRegen": 1796538340134,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -101554,7 +101554,7 @@
           "6281273074235@s.whatsapp.net": 3,
           "6285355207218@s.whatsapp.net": 5,
           "6285972825355@s.whatsapp.net": 3,
-          "6285359492615@s.whatsapp.net": 141,
+          "6285359492615@s.whatsapp.net": 143,
           "6283851307998@s.whatsapp.net": 1,
           "6285703132412@s.whatsapp.net": 3,
           "6281554348137@s.whatsapp.net": 5,
@@ -101958,7 +101958,7 @@
           "6281273074235@s.whatsapp.net": 3,
           "6285355207218@s.whatsapp.net": 5,
           "6285972825355@s.whatsapp.net": 3,
-          "6285359492615@s.whatsapp.net": 141,
+          "6285359492615@s.whatsapp.net": 143,
           "6283851307998@s.whatsapp.net": 1,
           "6285703132412@s.whatsapp.net": 3,
           "6281554348137@s.whatsapp.net": 5,
@@ -102324,8 +102324,8 @@
       "openTime": "05:00",
       "afk": {
         "6285359492615@s.whatsapp.net": {
-          "time": 1796486217758,
-          "reason": "malas"
+          "time": 1796538358294,
+          "reason": "lagi mls"
         }
       },
       "antisticker": false,
