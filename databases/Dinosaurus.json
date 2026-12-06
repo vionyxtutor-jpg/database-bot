@@ -1,7 +1,7 @@
 {
   "users": {
     "6282135318890@s.whatsapp.net": {
-      "exp": 973518,
+      "exp": 973528,
       "level": 11,
       "money": 3805203,
       "role": "🔥 Ksatria",
@@ -209,7 +209,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1796548681853,
+      "lastRegen": 1796560265064,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -17240,7 +17240,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1796559934007,
+      "lastRegen": 1796560268844,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -23883,7 +23883,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1796559789208,
+      "lastRegen": 1796560091985,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -95282,7 +95282,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1796546208469,
+      "lastRegen": 1796560243446,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -100924,7 +100924,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1796559184318,
+      "lastRegen": 1796560208283,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -102004,14 +102004,14 @@
           "628885811566@s.whatsapp.net": 4,
           "6285940494036@s.whatsapp.net": 27,
           "6287774858759@s.whatsapp.net": 816,
-          "6288211118565@s.whatsapp.net": 309,
+          "6288211118565@s.whatsapp.net": 327,
           "6282317951263@s.whatsapp.net": 169,
           "6289522380228@s.whatsapp.net": 312,
           "6285233341938@s.whatsapp.net": 7,
           "6285189315937@s.whatsapp.net": 5,
           "6281524828489@s.whatsapp.net": 47,
           "62895402371604@s.whatsapp.net": 300,
-          "6285815169166@s.whatsapp.net": 36,
+          "6285815169166@s.whatsapp.net": 47,
           "6283143846761@s.whatsapp.net": 2,
           "6282241406159@s.whatsapp.net": 380,
           "62895322824026@s.whatsapp.net": 268,
@@ -102345,7 +102345,7 @@
           "6285727527692@s.whatsapp.net": 1,
           "6285147442194@s.whatsapp.net": 1,
           "628134193164@s.whatsapp.net": 1,
-          "628816995016@s.whatsapp.net": 7
+          "628816995016@s.whatsapp.net": 8
         },
         "weekly": {
           "62895359645055@s.whatsapp.net": 3,
@@ -102408,14 +102408,14 @@
           "628885811566@s.whatsapp.net": 4,
           "6285940494036@s.whatsapp.net": 27,
           "6287774858759@s.whatsapp.net": 816,
-          "6288211118565@s.whatsapp.net": 309,
+          "6288211118565@s.whatsapp.net": 327,
           "6282317951263@s.whatsapp.net": 169,
           "6289522380228@s.whatsapp.net": 312,
           "6285233341938@s.whatsapp.net": 7,
           "6285189315937@s.whatsapp.net": 5,
           "6281524828489@s.whatsapp.net": 47,
           "62895402371604@s.whatsapp.net": 300,
-          "6285815169166@s.whatsapp.net": 36,
+          "6285815169166@s.whatsapp.net": 47,
           "6283143846761@s.whatsapp.net": 2,
           "6282241406159@s.whatsapp.net": 380,
           "62895322824026@s.whatsapp.net": 268,
@@ -102749,7 +102749,7 @@
           "6285727527692@s.whatsapp.net": 1,
           "6285147442194@s.whatsapp.net": 1,
           "628134193164@s.whatsapp.net": 1,
-          "628816995016@s.whatsapp.net": 7
+          "628816995016@s.whatsapp.net": 8
         }
       },
       "welcome": false,
@@ -102872,12 +102872,12 @@
     "120363413667026810@g.us": {
       "stats": {
         "daily": {
-          "6282135318890@s.whatsapp.net": 25,
-          "6281327928746@s.whatsapp.net": 15
+          "6282135318890@s.whatsapp.net": 28,
+          "6281327928746@s.whatsapp.net": 18
         },
         "weekly": {
-          "6282135318890@s.whatsapp.net": 25,
-          "6281327928746@s.whatsapp.net": 15
+          "6282135318890@s.whatsapp.net": 28,
+          "6281327928746@s.whatsapp.net": 18
         }
       },
       "welcome": false,
