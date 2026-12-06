@@ -95282,7 +95282,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1796469776943,
+      "lastRegen": 1796546208469,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -102442,11 +102442,11 @@
       "stats": {
         "daily": {
           "6282135318890@s.whatsapp.net": 24,
-          "6281327928746@s.whatsapp.net": 13
+          "6281327928746@s.whatsapp.net": 15
         },
         "weekly": {
           "6282135318890@s.whatsapp.net": 24,
-          "6281327928746@s.whatsapp.net": 13
+          "6281327928746@s.whatsapp.net": 15
         }
       },
       "welcome": false,
