@@ -16815,7 +16815,7 @@
       "gameWinsDate": ""
     },
     "6287774858759@s.whatsapp.net": {
-      "exp": 45,
+      "exp": 50,
       "level": 1,
       "money": 0,
       "role": "🌱 Pemula",
@@ -17023,7 +17023,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1796537017893,
+      "lastRegen": 1796538590504,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -17240,7 +17240,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1796538161860,
+      "lastRegen": 1796538619104,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -101567,8 +101567,8 @@
           "6287792487712@s.whatsapp.net": 34,
           "628885811566@s.whatsapp.net": 4,
           "6285940494036@s.whatsapp.net": 4,
-          "6287774858759@s.whatsapp.net": 766,
-          "6288211118565@s.whatsapp.net": 237,
+          "6287774858759@s.whatsapp.net": 769,
+          "6288211118565@s.whatsapp.net": 238,
           "6282317951263@s.whatsapp.net": 149,
           "6289522380228@s.whatsapp.net": 281,
           "6285233341938@s.whatsapp.net": 7,
@@ -101971,8 +101971,8 @@
           "6287792487712@s.whatsapp.net": 34,
           "628885811566@s.whatsapp.net": 4,
           "6285940494036@s.whatsapp.net": 4,
-          "6287774858759@s.whatsapp.net": 766,
-          "6288211118565@s.whatsapp.net": 237,
+          "6287774858759@s.whatsapp.net": 769,
+          "6288211118565@s.whatsapp.net": 238,
           "6282317951263@s.whatsapp.net": 149,
           "6289522380228@s.whatsapp.net": 281,
           "6285233341938@s.whatsapp.net": 7,
@@ -102326,6 +102326,10 @@
         "6285359492615@s.whatsapp.net": {
           "time": 1796538358294,
           "reason": "lagi mls"
+        },
+        "6287774858759@s.whatsapp.net": {
+          "time": 1796538620341,
+          "reason": "mau bobo"
         }
       },
       "antisticker": false,
