@@ -2773,7 +2773,7 @@
       "premiumTime": 0
     },
     "6282227481004@s.whatsapp.net": {
-      "exp": 60,
+      "exp": 65,
       "level": 1,
       "money": 0,
       "role": "🌱 Pemula",
@@ -2980,7 +2980,14 @@
       "totalMulung": 0,
       "totalCook": 0,
       "premium": false,
-      "premiumTime": 0
+      "premiumTime": 0,
+      "lastRegen": 1796644422736,
+      "lastDungeon": 0,
+      "lastDuel": 0,
+      "lastCrimeAt": 0,
+      "crimeBounty": 0,
+      "gameWinsToday": 0,
+      "gameWinsDate": ""
     },
     "6283176588184@s.whatsapp.net": {
       "exp": 20,
@@ -22812,7 +22819,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1796643363589,
+      "lastRegen": 1796644457399,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -103197,14 +103204,14 @@
           "6282135318890@s.whatsapp.net": 2,
           "6283125512488@s.whatsapp.net": 2,
           "62882006231343@s.whatsapp.net": 5,
-          "6282227481004@s.whatsapp.net": 29,
+          "6282227481004@s.whatsapp.net": 31,
           "6283176588184@s.whatsapp.net": 7
         },
         "weekly": {
           "6282135318890@s.whatsapp.net": 2,
           "6283125512488@s.whatsapp.net": 2,
           "62882006231343@s.whatsapp.net": 5,
-          "6282227481004@s.whatsapp.net": 29,
+          "6282227481004@s.whatsapp.net": 31,
           "6283176588184@s.whatsapp.net": 7
         }
       },
@@ -104122,7 +104129,7 @@
           "628987505304@s.whatsapp.net": 3,
           "6282298134538@s.whatsapp.net": 1,
           "6282135318890@s.whatsapp.net": 14,
-          "6281337221976@s.whatsapp.net": 55,
+          "6281337221976@s.whatsapp.net": 56,
           "6285136569028@s.whatsapp.net": 6,
           "6283187758577@s.whatsapp.net": 92,
           "6283189957519@s.whatsapp.net": 19,
@@ -104160,7 +104167,7 @@
           "628987505304@s.whatsapp.net": 3,
           "6282298134538@s.whatsapp.net": 1,
           "6282135318890@s.whatsapp.net": 14,
-          "6281337221976@s.whatsapp.net": 55,
+          "6281337221976@s.whatsapp.net": 56,
           "6285136569028@s.whatsapp.net": 6,
           "6283187758577@s.whatsapp.net": 92,
           "6283189957519@s.whatsapp.net": 19,
