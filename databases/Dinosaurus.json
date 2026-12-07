@@ -426,7 +426,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1796608669165,
+      "lastRegen": 1796611332655,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -25173,7 +25173,7 @@
       "premiumTime": 0
     },
     "6285154786641@s.whatsapp.net": {
-      "exp": 2115,
+      "exp": 2145,
       "level": 1,
       "money": 0,
       "role": "🌱 Pemula",
@@ -25381,7 +25381,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1796608669003,
+      "lastRegen": 1796611332651,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -102655,21 +102655,21 @@
       "stats": {
         "daily": {
           "6282135318890@s.whatsapp.net": 298,
-          "6285123721601@s.whatsapp.net": 977,
+          "6285123721601@s.whatsapp.net": 988,
           "6289676902300@s.whatsapp.net": 55,
           "6285147519536@s.whatsapp.net": 92,
           "6285138665779@s.whatsapp.net": 153,
           "6285138665786@s.whatsapp.net": 1,
-          "6285154786641@s.whatsapp.net": 481
+          "6285154786641@s.whatsapp.net": 487
         },
         "weekly": {
           "6282135318890@s.whatsapp.net": 298,
-          "6285123721601@s.whatsapp.net": 977,
+          "6285123721601@s.whatsapp.net": 988,
           "6289676902300@s.whatsapp.net": 55,
           "6285147519536@s.whatsapp.net": 92,
           "6285138665779@s.whatsapp.net": 153,
           "6285138665786@s.whatsapp.net": 1,
-          "6285154786641@s.whatsapp.net": 481
+          "6285154786641@s.whatsapp.net": 487
         }
       },
       "welcome": false,
