@@ -18110,7 +18110,7 @@
       "premiumTime": 0
     },
     "6281542425742@s.whatsapp.net": {
-      "exp": 13263,
+      "exp": 13268,
       "level": 19,
       "money": 0,
       "role": "🌋 Penantang Api",
@@ -18118,7 +18118,7 @@
       "bank": 631419,
       "health": 290,
       "maxHealth": 290,
-      "stamina": 456,
+      "stamina": 466,
       "maxStamina": 600,
       "sword": 0,
       "sworddurability": 0,
@@ -18321,7 +18321,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1796742364499,
+      "lastRegen": 1796744062883,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -106887,7 +106887,7 @@
         "daily": {
           "6285812802660@s.whatsapp.net": 1,
           "6283153232456@s.whatsapp.net": 1,
-          "6281542425742@s.whatsapp.net": 133,
+          "6281542425742@s.whatsapp.net": 135,
           "6285823377064@s.whatsapp.net": 28,
           "6287791990667@s.whatsapp.net": 8,
           "6281396229094@s.whatsapp.net": 22,
@@ -106927,7 +106927,7 @@
         "weekly": {
           "6285812802660@s.whatsapp.net": 1,
           "6283153232456@s.whatsapp.net": 1,
-          "6281542425742@s.whatsapp.net": 133,
+          "6281542425742@s.whatsapp.net": 135,
           "6285823377064@s.whatsapp.net": 28,
           "6287791990667@s.whatsapp.net": 8,
           "6281396229094@s.whatsapp.net": 22,
