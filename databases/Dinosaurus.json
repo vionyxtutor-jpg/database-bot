@@ -1,16 +1,16 @@
 {
   "users": {
     "6282135318890@s.whatsapp.net": {
-      "exp": 382327,
-      "level": 31,
-      "money": 8965203,
-      "role": "🐉 Penjinak Naga",
+      "exp": 34073,
+      "level": 36,
+      "money": 11005203,
+      "role": "🌙 Penjaga Malam",
       "chip": 0,
       "bank": 0,
-      "health": 455,
-      "maxHealth": 455,
-      "stamina": 810,
-      "maxStamina": 810,
+      "health": 480,
+      "maxHealth": 480,
+      "stamina": 860,
+      "maxStamina": 860,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -209,7 +209,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1796742486483,
+      "lastRegen": 1796743866050,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -426,7 +426,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1796742491717,
+      "lastRegen": 1796743866822,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -105867,8 +105867,8 @@
     "120363427213259333@g.us": {
       "stats": {
         "daily": {
-          "6282135318890@s.whatsapp.net": 355,
-          "6285123721601@s.whatsapp.net": 1182,
+          "6282135318890@s.whatsapp.net": 356,
+          "6285123721601@s.whatsapp.net": 1184,
           "6289676902300@s.whatsapp.net": 74,
           "6285147519536@s.whatsapp.net": 109,
           "6285138665779@s.whatsapp.net": 153,
@@ -105878,8 +105878,8 @@
           "6285602531403@s.whatsapp.net": 1
         },
         "weekly": {
-          "6282135318890@s.whatsapp.net": 355,
-          "6285123721601@s.whatsapp.net": 1182,
+          "6282135318890@s.whatsapp.net": 356,
+          "6285123721601@s.whatsapp.net": 1184,
           "6289676902300@s.whatsapp.net": 74,
           "6285147519536@s.whatsapp.net": 109,
           "6285138665779@s.whatsapp.net": 153,
