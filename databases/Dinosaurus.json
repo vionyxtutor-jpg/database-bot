@@ -1,7 +1,7 @@
 {
   "users": {
     "6282135318890@s.whatsapp.net": {
-      "exp": 34378,
+      "exp": 34383,
       "level": 36,
       "money": 11005203,
       "role": "🌙 Penjaga Malam",
@@ -106895,14 +106895,14 @@
     "120363428114909873@g.us": {
       "stats": {
         "daily": {
-          "6282135318890@s.whatsapp.net": 7,
+          "6282135318890@s.whatsapp.net": 8,
           "6283125512488@s.whatsapp.net": 2,
           "62882006231343@s.whatsapp.net": 7,
           "6282227481004@s.whatsapp.net": 33,
           "6283176588184@s.whatsapp.net": 7
         },
         "weekly": {
-          "6282135318890@s.whatsapp.net": 7,
+          "6282135318890@s.whatsapp.net": 8,
           "6283125512488@s.whatsapp.net": 2,
           "62882006231343@s.whatsapp.net": 7,
           "6282227481004@s.whatsapp.net": 33,
@@ -107932,12 +107932,12 @@
     "120363413667026810@g.us": {
       "stats": {
         "daily": {
-          "6282135318890@s.whatsapp.net": 30,
-          "6281327928746@s.whatsapp.net": 21
+          "6282135318890@s.whatsapp.net": 33,
+          "6281327928746@s.whatsapp.net": 25
         },
         "weekly": {
-          "6282135318890@s.whatsapp.net": 30,
-          "6281327928746@s.whatsapp.net": 21
+          "6282135318890@s.whatsapp.net": 33,
+          "6281327928746@s.whatsapp.net": 25
         }
       },
       "welcome": false,
