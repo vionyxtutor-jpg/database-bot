@@ -25352,7 +25352,7 @@
       "premiumTime": 0
     },
     "6285154786641@s.whatsapp.net": {
-      "exp": 2870,
+      "exp": 2900,
       "level": 1,
       "money": 0,
       "role": "🌱 Pemula",
@@ -105912,7 +105912,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1796781910003,
+      "lastRegen": 1796794095689,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -106341,23 +106341,23 @@
       "stats": {
         "daily": {
           "6282135318890@s.whatsapp.net": 399,
-          "6285123721601@s.whatsapp.net": 1274,
+          "6285123721601@s.whatsapp.net": 1280,
           "6289676902300@s.whatsapp.net": 74,
           "6285147519536@s.whatsapp.net": 111,
           "6285138665779@s.whatsapp.net": 153,
           "6285138665786@s.whatsapp.net": 1,
-          "6285154786641@s.whatsapp.net": 684,
+          "6285154786641@s.whatsapp.net": 690,
           "6285123721742@s.whatsapp.net": 4,
           "6285602531403@s.whatsapp.net": 3
         },
         "weekly": {
           "6282135318890@s.whatsapp.net": 399,
-          "6285123721601@s.whatsapp.net": 1274,
+          "6285123721601@s.whatsapp.net": 1280,
           "6289676902300@s.whatsapp.net": 74,
           "6285147519536@s.whatsapp.net": 111,
           "6285138665779@s.whatsapp.net": 153,
           "6285138665786@s.whatsapp.net": 1,
-          "6285154786641@s.whatsapp.net": 684,
+          "6285154786641@s.whatsapp.net": 690,
           "6285123721742@s.whatsapp.net": 4,
           "6285602531403@s.whatsapp.net": 3
         }
@@ -107398,7 +107398,7 @@
           "628388962152@s.whatsapp.net": 5,
           "6287725042012@s.whatsapp.net": 9,
           "6282174190023@s.whatsapp.net": 97,
-          "6282312737163@s.whatsapp.net": 4
+          "6282312737163@s.whatsapp.net": 6
         },
         "weekly": {
           "6285812802660@s.whatsapp.net": 1,
@@ -107439,7 +107439,7 @@
           "628388962152@s.whatsapp.net": 5,
           "6287725042012@s.whatsapp.net": 9,
           "6282174190023@s.whatsapp.net": 97,
-          "6282312737163@s.whatsapp.net": 4
+          "6282312737163@s.whatsapp.net": 6
         }
       },
       "welcome": false,
@@ -107452,10 +107452,6 @@
         "6283187758577@s.whatsapp.net": {
           "time": 1796741536872,
           "reason": "tido"
-        },
-        "6282312737163@s.whatsapp.net": {
-          "time": 1796781951749,
-          "reason": "𝗧𝗮𝗻𝗽𝗮 𝗮𝗹𝗮𝘀𝗮𝗻"
         },
         "6285748849506@s.whatsapp.net": {
           "time": 1796782135352,
