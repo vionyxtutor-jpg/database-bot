@@ -105446,11 +105446,11 @@
       "money": 8567,
       "chip": 0,
       "bank": 0,
-      "health": 188,
+      "health": 200,
       "maxHealth": 200,
-      "stamina": 231,
+      "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1796742539957,
+      "lastRegen": 1796801780802,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -107404,7 +107404,7 @@
           "6287717077132@s.whatsapp.net": 12,
           "628388962152@s.whatsapp.net": 5,
           "6287725042012@s.whatsapp.net": 9,
-          "6282174190023@s.whatsapp.net": 97,
+          "6282174190023@s.whatsapp.net": 99,
           "6282312737163@s.whatsapp.net": 17
         },
         "weekly": {
@@ -107445,7 +107445,7 @@
           "6287717077132@s.whatsapp.net": 12,
           "628388962152@s.whatsapp.net": 5,
           "6287725042012@s.whatsapp.net": 9,
-          "6282174190023@s.whatsapp.net": 97,
+          "6282174190023@s.whatsapp.net": 99,
           "6282312737163@s.whatsapp.net": 17
         }
       },
