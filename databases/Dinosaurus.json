@@ -680,7 +680,7 @@
       "premiumTime": 0
     },
     "6283125512488@s.whatsapp.net": {
-      "exp": 0,
+      "exp": 5,
       "level": 1,
       "money": 0,
       "role": "🌱 Pemula",
@@ -837,7 +837,10 @@
       "upgrades": {
         "atk": 0,
         "def": 0,
-        "hp": 0
+        "hp": 0,
+        "stamina": 0,
+        "ladang": 0,
+        "kandang": 0
       },
       "skill": null,
       "referalCode": null,
@@ -887,7 +890,46 @@
       "totalMulung": 0,
       "totalCook": 0,
       "premium": false,
-      "premiumTime": 0
+      "premiumTime": 0,
+      "lastRegen": 1796831130978,
+      "lastDungeon": 0,
+      "lastDuel": 0,
+      "lastCrimeAt": 0,
+      "crimeBounty": 0,
+      "gameWinsToday": 0,
+      "gameWinsDate": "",
+      "enchants": {
+        "sword": 0,
+        "armor": 0,
+        "pickaxe": 0,
+        "axe": 0,
+        "fishingrod": 0
+      },
+      "ladang": [],
+      "kandang": {},
+      "stocks": {},
+      "achievements": [],
+      "title": "",
+      "guild": "",
+      "rumah": 0,
+      "kendaraan": 0,
+      "towerFloor": 1,
+      "debt": 0,
+      "deposito": {
+        "amount": 0,
+        "matureAt": 0
+      },
+      "hokiCharges": 0,
+      "jailUntil": 0,
+      "loveLevel": 0,
+      "nikahDengan": "",
+      "dailyQuest": {
+        "date": "2026-12-09",
+        "work": 0,
+        "gather": 0,
+        "trade": 0,
+        "claimed": false
+      }
     },
     "6285859709187@s.whatsapp.net": {
       "exp": 0,
@@ -107246,7 +107288,7 @@
       "premiumTime": 0
     },
     "628211424243@s.whatsapp.net": {
-      "exp": 10,
+      "exp": 15,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -107568,21 +107610,21 @@
       "stats": {
         "daily": {
           "6282135318890@s.whatsapp.net": 14,
-          "6283125512488@s.whatsapp.net": 2,
+          "6283125512488@s.whatsapp.net": 3,
           "62882006231343@s.whatsapp.net": 20,
           "6282227481004@s.whatsapp.net": 33,
           "6283176588184@s.whatsapp.net": 23,
           "6281327928746@s.whatsapp.net": 2,
-          "628211424243@s.whatsapp.net": 6
+          "628211424243@s.whatsapp.net": 8
         },
         "weekly": {
           "6282135318890@s.whatsapp.net": 14,
-          "6283125512488@s.whatsapp.net": 2,
+          "6283125512488@s.whatsapp.net": 3,
           "62882006231343@s.whatsapp.net": 20,
           "6282227481004@s.whatsapp.net": 33,
           "6283176588184@s.whatsapp.net": 23,
           "6281327928746@s.whatsapp.net": 2,
-          "628211424243@s.whatsapp.net": 6
+          "628211424243@s.whatsapp.net": 8
         }
       },
       "welcome": false,
