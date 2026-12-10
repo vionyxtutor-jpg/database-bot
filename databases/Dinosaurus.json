@@ -18922,7 +18922,7 @@
       "gameWinsDate": ""
     },
     "6281396229094@s.whatsapp.net": {
-      "exp": 0,
+      "exp": 5,
       "level": 1,
       "money": 0,
       "role": "🌱 Pemula",
@@ -108772,7 +108772,7 @@
           "6281542425742@s.whatsapp.net": 174,
           "6285823377064@s.whatsapp.net": 28,
           "6287791990667@s.whatsapp.net": 9,
-          "6281396229094@s.whatsapp.net": 34,
+          "6281396229094@s.whatsapp.net": 35,
           "6285282028881@s.whatsapp.net": 1,
           "6281316047292@s.whatsapp.net": 17,
           "6285752565003@s.whatsapp.net": 1,
@@ -108813,7 +108813,7 @@
           "6281542425742@s.whatsapp.net": 174,
           "6285823377064@s.whatsapp.net": 28,
           "6287791990667@s.whatsapp.net": 9,
-          "6281396229094@s.whatsapp.net": 34,
+          "6281396229094@s.whatsapp.net": 35,
           "6285282028881@s.whatsapp.net": 1,
           "6281316047292@s.whatsapp.net": 17,
           "6285752565003@s.whatsapp.net": 1,
@@ -108859,6 +108859,10 @@
         "6282312737163@s.whatsapp.net": {
           "time": 1796814131911,
           "reason": "𝗧𝗮𝗻𝗽𝗮 𝗮𝗹𝗮𝘀𝗮𝗻"
+        },
+        "6281396229094@s.whatsapp.net": {
+          "time": 1796884161489,
+          "reason": "test"
         }
       },
       "antisticker": false,
