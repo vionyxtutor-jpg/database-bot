@@ -2225,7 +2225,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1796824899916,
+      "lastRegen": 1796860875465,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -95328,7 +95328,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1796455582409,
+      "lastRegen": 1796860876246,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -100753,7 +100753,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1796513013905,
+      "lastRegen": 1796860934709,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -107649,16 +107649,16 @@
     "120363409371640021@g.us": {
       "stats": {
         "daily": {
-          "6285755536055@s.whatsapp.net": 13,
+          "6285755536055@s.whatsapp.net": 24,
           "6282135318890@s.whatsapp.net": 27,
-          "6285181559490@s.whatsapp.net": 1,
+          "6285181559490@s.whatsapp.net": 6,
           "6289674143020@s.whatsapp.net": 1,
           "6281385283687@s.whatsapp.net": 7
         },
         "weekly": {
-          "6285755536055@s.whatsapp.net": 13,
+          "6285755536055@s.whatsapp.net": 24,
           "6282135318890@s.whatsapp.net": 27,
-          "6285181559490@s.whatsapp.net": 1,
+          "6285181559490@s.whatsapp.net": 6,
           "6289674143020@s.whatsapp.net": 1,
           "6281385283687@s.whatsapp.net": 7
         }
@@ -108085,7 +108085,7 @@
           "6285143120889@s.whatsapp.net": 3,
           "6285727527692@s.whatsapp.net": 3,
           "6285147442194@s.whatsapp.net": 1,
-          "628134193164@s.whatsapp.net": 1,
+          "628134193164@s.whatsapp.net": 2,
           "628816995016@s.whatsapp.net": 14,
           "62895322452731@s.whatsapp.net": 10,
           "6285343593360@s.whatsapp.net": 2,
@@ -108499,7 +108499,7 @@
           "6285143120889@s.whatsapp.net": 3,
           "6285727527692@s.whatsapp.net": 3,
           "6285147442194@s.whatsapp.net": 1,
-          "628134193164@s.whatsapp.net": 1,
+          "628134193164@s.whatsapp.net": 2,
           "628816995016@s.whatsapp.net": 14,
           "62895322452731@s.whatsapp.net": 10,
           "6285343593360@s.whatsapp.net": 2,
