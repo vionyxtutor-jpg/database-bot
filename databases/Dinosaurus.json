@@ -1,7 +1,7 @@
 {
   "users": {
     "6282135318890@s.whatsapp.net": {
-      "exp": 34518,
+      "exp": 34528,
       "level": 36,
       "money": 11005203,
       "role": "🌙 Penjaga Malam",
@@ -209,7 +209,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1796866882899,
+      "lastRegen": 1796884198903,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -23728,7 +23728,7 @@
       "gameWinsDate": ""
     },
     "6283187758577@s.whatsapp.net": {
-      "exp": 10,
+      "exp": 15,
       "level": 1,
       "money": 0,
       "role": "🌱 Pemula",
@@ -107733,7 +107733,7 @@
     "120363427213259333@g.us": {
       "stats": {
         "daily": {
-          "6282135318890@s.whatsapp.net": 484,
+          "6282135318890@s.whatsapp.net": 486,
           "6285123721601@s.whatsapp.net": 1379,
           "6289676902300@s.whatsapp.net": 87,
           "6285147519536@s.whatsapp.net": 120,
@@ -107744,7 +107744,7 @@
           "6285602531403@s.whatsapp.net": 6
         },
         "weekly": {
-          "6282135318890@s.whatsapp.net": 484,
+          "6282135318890@s.whatsapp.net": 486,
           "6285123721601@s.whatsapp.net": 1379,
           "6289676902300@s.whatsapp.net": 87,
           "6285147519536@s.whatsapp.net": 120,
@@ -108791,7 +108791,7 @@
           "6282135318890@s.whatsapp.net": 14,
           "6281337221976@s.whatsapp.net": 241,
           "6285136569028@s.whatsapp.net": 16,
-          "6283187758577@s.whatsapp.net": 97,
+          "6283187758577@s.whatsapp.net": 98,
           "6283189957519@s.whatsapp.net": 60,
           "6285789031765@s.whatsapp.net": 1,
           "6282138016549@s.whatsapp.net": 5,
@@ -108832,7 +108832,7 @@
           "6282135318890@s.whatsapp.net": 14,
           "6281337221976@s.whatsapp.net": 241,
           "6285136569028@s.whatsapp.net": 16,
-          "6283187758577@s.whatsapp.net": 97,
+          "6283187758577@s.whatsapp.net": 98,
           "6283189957519@s.whatsapp.net": 60,
           "6285789031765@s.whatsapp.net": 1,
           "6282138016549@s.whatsapp.net": 5,
@@ -108863,6 +108863,10 @@
         "6281396229094@s.whatsapp.net": {
           "time": 1796884161489,
           "reason": "test"
+        },
+        "6283187758577@s.whatsapp.net": {
+          "time": 1796884221775,
+          "reason": "bentar tido dulu"
         }
       },
       "antisticker": false,
