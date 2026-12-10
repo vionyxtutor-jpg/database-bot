@@ -23721,7 +23721,7 @@
       "gameWinsDate": ""
     },
     "6283187758577@s.whatsapp.net": {
-      "exp": 5,
+      "exp": 10,
       "level": 1,
       "money": 0,
       "role": "🌱 Pemula",
@@ -23929,7 +23929,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1796741536863,
+      "lastRegen": 1796862253187,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -108565,7 +108565,7 @@
           "6282135318890@s.whatsapp.net": 14,
           "6281337221976@s.whatsapp.net": 240,
           "6285136569028@s.whatsapp.net": 16,
-          "6283187758577@s.whatsapp.net": 93,
+          "6283187758577@s.whatsapp.net": 96,
           "6283189957519@s.whatsapp.net": 53,
           "6285789031765@s.whatsapp.net": 1,
           "6282138016549@s.whatsapp.net": 5,
@@ -108606,7 +108606,7 @@
           "6282135318890@s.whatsapp.net": 14,
           "6281337221976@s.whatsapp.net": 240,
           "6285136569028@s.whatsapp.net": 16,
-          "6283187758577@s.whatsapp.net": 93,
+          "6283187758577@s.whatsapp.net": 96,
           "6283189957519@s.whatsapp.net": 53,
           "6285789031765@s.whatsapp.net": 1,
           "6282138016549@s.whatsapp.net": 5,
@@ -108630,10 +108630,6 @@
       "closeTime": "22:00",
       "openTime": "07:00",
       "afk": {
-        "6283187758577@s.whatsapp.net": {
-          "time": 1796741536872,
-          "reason": "tido"
-        },
         "6282312737163@s.whatsapp.net": {
           "time": 1796814131911,
           "reason": "𝗧𝗮𝗻𝗽𝗮 𝗮𝗹𝗮𝘀𝗮𝗻"
@@ -108641,6 +108637,10 @@
         "6283189957519@s.whatsapp.net": {
           "time": 1796828387744,
           "reason": "𝗧𝗮𝗻𝗽𝗮 𝗮𝗹𝗮𝘀𝗮𝗻"
+        },
+        "6283187758577@s.whatsapp.net": {
+          "time": 1796862281345,
+          "reason": "nugas lagi"
         }
       },
       "antisticker": false,
