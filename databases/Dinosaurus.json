@@ -1,7 +1,7 @@
 {
   "users": {
     "6282135318890@s.whatsapp.net": {
-      "exp": 34583,
+      "exp": 34588,
       "level": 36,
       "money": 11005203,
       "role": "🌙 Penjaga Malam",
@@ -158,7 +158,10 @@
       "upgrades": {
         "atk": 0,
         "def": 0,
-        "hp": 0
+        "hp": 0,
+        "stamina": 0,
+        "ladang": 0,
+        "kandang": 0
       },
       "skill": null,
       "referalCode": null,
@@ -215,7 +218,39 @@
       "lastCrimeAt": 0,
       "crimeBounty": 0,
       "gameWinsToday": 0,
-      "gameWinsDate": ""
+      "gameWinsDate": "",
+      "enchants": {
+        "sword": 0,
+        "armor": 0,
+        "pickaxe": 0,
+        "axe": 0,
+        "fishingrod": 0
+      },
+      "ladang": [],
+      "kandang": {},
+      "stocks": {},
+      "achievements": [],
+      "title": "",
+      "guild": "",
+      "rumah": 0,
+      "kendaraan": 0,
+      "towerFloor": 1,
+      "debt": 0,
+      "deposito": {
+        "amount": 0,
+        "matureAt": 0
+      },
+      "hokiCharges": 0,
+      "jailUntil": 0,
+      "loveLevel": 0,
+      "nikahDengan": "",
+      "dailyQuest": {
+        "date": "2026-12-11",
+        "work": 0,
+        "gather": 0,
+        "trade": 0,
+        "claimed": false
+      }
     },
     "6285123721601@s.whatsapp.net": {
       "exp": 10,
@@ -109042,8 +109077,8 @@
     "120363427213259333@g.us": {
       "stats": {
         "daily": {
-          "6282135318890@s.whatsapp.net": 507,
-          "6285123721601@s.whatsapp.net": 1394,
+          "6282135318890@s.whatsapp.net": 508,
+          "6285123721601@s.whatsapp.net": 1395,
           "6289676902300@s.whatsapp.net": 96,
           "6285147519536@s.whatsapp.net": 126,
           "6285138665779@s.whatsapp.net": 153,
@@ -109053,8 +109088,8 @@
           "6285602531403@s.whatsapp.net": 6
         },
         "weekly": {
-          "6282135318890@s.whatsapp.net": 507,
-          "6285123721601@s.whatsapp.net": 1394,
+          "6282135318890@s.whatsapp.net": 508,
+          "6285123721601@s.whatsapp.net": 1395,
           "6289676902300@s.whatsapp.net": 96,
           "6285147519536@s.whatsapp.net": 126,
           "6285138665779@s.whatsapp.net": 153,
