@@ -1,7 +1,7 @@
 {
   "users": {
     "6282135318890@s.whatsapp.net": {
-      "exp": 34643,
+      "exp": 34648,
       "level": 36,
       "money": 11005203,
       "role": "🌙 Penjaga Malam",
@@ -106035,7 +106035,7 @@
       "premiumTime": 0
     },
     "6282312737163@s.whatsapp.net": {
-      "exp": 15,
+      "exp": 20,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -109077,7 +109077,7 @@
     "120363427213259333@g.us": {
       "stats": {
         "daily": {
-          "6282135318890@s.whatsapp.net": 548,
+          "6282135318890@s.whatsapp.net": 549,
           "6285123721601@s.whatsapp.net": 1405,
           "6289676902300@s.whatsapp.net": 106,
           "6285147519536@s.whatsapp.net": 134,
@@ -109088,7 +109088,7 @@
           "6285602531403@s.whatsapp.net": 6
         },
         "weekly": {
-          "6282135318890@s.whatsapp.net": 548,
+          "6282135318890@s.whatsapp.net": 549,
           "6285123721601@s.whatsapp.net": 1405,
           "6289676902300@s.whatsapp.net": 106,
           "6285147519536@s.whatsapp.net": 134,
@@ -110155,7 +110155,7 @@
           "628388962152@s.whatsapp.net": 22,
           "6287725042012@s.whatsapp.net": 10,
           "6282174190023@s.whatsapp.net": 126,
-          "6282312737163@s.whatsapp.net": 22,
+          "6282312737163@s.whatsapp.net": 23,
           "6283897926069@s.whatsapp.net": 3,
           "6281775288930@s.whatsapp.net": 1,
           "6282349221885@s.whatsapp.net": 1
@@ -110199,7 +110199,7 @@
           "628388962152@s.whatsapp.net": 22,
           "6287725042012@s.whatsapp.net": 10,
           "6282174190023@s.whatsapp.net": 126,
-          "6282312737163@s.whatsapp.net": 22,
+          "6282312737163@s.whatsapp.net": 23,
           "6283897926069@s.whatsapp.net": 3,
           "6281775288930@s.whatsapp.net": 1,
           "6282349221885@s.whatsapp.net": 1
@@ -110219,6 +110219,10 @@
         "6287725042012@s.whatsapp.net": {
           "time": 1796906335010,
           "reason": "mau bertapa di gunung shaolin"
+        },
+        "6282312737163@s.whatsapp.net": {
+          "time": 1796977129882,
+          "reason": "Nikah sama kambing"
         }
       },
       "antisticker": false,
