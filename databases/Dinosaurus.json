@@ -24414,7 +24414,7 @@
       "premiumTime": 0
     },
     "6283189957519@s.whatsapp.net": {
-      "exp": 10,
+      "exp": 15,
       "level": 1,
       "money": 0,
       "role": "🌱 Pemula",
@@ -24622,7 +24622,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1796910770199,
+      "lastRegen": 1797001447868,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -110585,7 +110585,7 @@
           "6281337221976@s.whatsapp.net": 296,
           "6285136569028@s.whatsapp.net": 16,
           "6283187758577@s.whatsapp.net": 148,
-          "6283189957519@s.whatsapp.net": 61,
+          "6283189957519@s.whatsapp.net": 63,
           "6285789031765@s.whatsapp.net": 1,
           "6282138016549@s.whatsapp.net": 10,
           "6285882920241@s.whatsapp.net": 39,
@@ -110629,7 +110629,7 @@
           "6281337221976@s.whatsapp.net": 296,
           "6285136569028@s.whatsapp.net": 16,
           "6283187758577@s.whatsapp.net": 148,
-          "6283189957519@s.whatsapp.net": 61,
+          "6283189957519@s.whatsapp.net": 63,
           "6285789031765@s.whatsapp.net": 1,
           "6282138016549@s.whatsapp.net": 10,
           "6285882920241@s.whatsapp.net": 39,
@@ -110666,6 +110666,10 @@
         "6282312737163@s.whatsapp.net": {
           "time": 1796977129882,
           "reason": "Nikah sama kambing"
+        },
+        "6283189957519@s.whatsapp.net": {
+          "time": 1797001450454,
+          "reason": "𝗧𝗮𝗻𝗽𝗮 𝗮𝗹𝗮𝘀𝗮𝗻"
         }
       },
       "antisticker": false,
