@@ -228,7 +228,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797083675801,
+      "lastRegen": 1797084063542,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -445,7 +445,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797083748568,
+      "lastRegen": 1797084075022,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -1364,15 +1364,43 @@
       "stats": {
         "daily": {
           "6282188763630@s.whatsapp.net": 18,
-          "6283167160610@s.whatsapp.net": 8,
+          "6283167160610@s.whatsapp.net": 9,
           "6285955059028@s.whatsapp.net": 11,
           "6282154728072@s.whatsapp.net": 1
         },
         "weekly": {
           "6282188763630@s.whatsapp.net": 18,
-          "6283167160610@s.whatsapp.net": 8,
+          "6283167160610@s.whatsapp.net": 9,
           "6285955059028@s.whatsapp.net": 11,
           "6282154728072@s.whatsapp.net": 1
+        }
+      },
+      "welcome": false,
+      "goodbye": false,
+      "mute": false,
+      "autoclose": false,
+      "closeTime": null,
+      "openTime": null,
+      "afk": {},
+      "antisticker": false,
+      "antimediapic": false,
+      "antimediavid": false,
+      "antivoice": false,
+      "antidocument": false,
+      "antiviewonce": false,
+      "antitoxic": false,
+      "antitagsw": false,
+      "antitagswkick": false,
+      "blacklist": [],
+      "warn": {}
+    },
+    "120363428114909873@g.us": {
+      "stats": {
+        "daily": {
+          "6282188763630@s.whatsapp.net": 1
+        },
+        "weekly": {
+          "6282188763630@s.whatsapp.net": 1
         }
       },
       "welcome": false,
@@ -1417,6 +1445,16 @@
       "all": false
     },
     "120363428788782602@g.us": {
+      "gc": false,
+      "ch": false,
+      "ig": false,
+      "tg": false,
+      "tw": false,
+      "tt": false,
+      "fb": false,
+      "all": false
+    },
+    "120363428114909873@g.us": {
       "gc": false,
       "ch": false,
       "ig": false,
