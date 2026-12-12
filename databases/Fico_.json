@@ -1,7 +1,7 @@
 {
   "users": {
     "6282312679678@s.whatsapp.net": {
-      "exp": 10,
+      "exp": 30,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -439,12 +439,12 @@
     "120363429267997060@g.us": {
       "stats": {
         "daily": {
-          "6282312679678@s.whatsapp.net": 2,
-          "6285123721746@s.whatsapp.net": 2
+          "6282312679678@s.whatsapp.net": 6,
+          "6285123721746@s.whatsapp.net": 8
         },
         "weekly": {
-          "6282312679678@s.whatsapp.net": 2,
-          "6285123721746@s.whatsapp.net": 2
+          "6282312679678@s.whatsapp.net": 6,
+          "6285123721746@s.whatsapp.net": 8
         }
       },
       "welcome": false,
@@ -487,5 +487,7 @@
     "date": "2026-12-12",
     "targetMin": 1330,
     "sent": false
-  }
+  },
+  "responList": [],
+  "_responListMigrated": true
 }
