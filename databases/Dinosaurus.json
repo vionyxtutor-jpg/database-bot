@@ -19172,7 +19172,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1796883977334,
+      "lastRegen": 1797040180508,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -110565,7 +110565,7 @@
           "6281542425742@s.whatsapp.net": 236,
           "6285823377064@s.whatsapp.net": 40,
           "6287791990667@s.whatsapp.net": 13,
-          "6281396229094@s.whatsapp.net": 35,
+          "6281396229094@s.whatsapp.net": 37,
           "6285282028881@s.whatsapp.net": 1,
           "6281316047292@s.whatsapp.net": 19,
           "6285752565003@s.whatsapp.net": 1,
@@ -110609,7 +110609,7 @@
           "6281542425742@s.whatsapp.net": 236,
           "6285823377064@s.whatsapp.net": 40,
           "6287791990667@s.whatsapp.net": 13,
-          "6281396229094@s.whatsapp.net": 35,
+          "6281396229094@s.whatsapp.net": 37,
           "6285282028881@s.whatsapp.net": 1,
           "6281316047292@s.whatsapp.net": 19,
           "6285752565003@s.whatsapp.net": 1,
@@ -110655,10 +110655,6 @@
       "closeTime": "22:00",
       "openTime": "07:00",
       "afk": {
-        "6281396229094@s.whatsapp.net": {
-          "time": 1796884161489,
-          "reason": "test"
-        },
         "6287725042012@s.whatsapp.net": {
           "time": 1796906335010,
           "reason": "mau bertapa di gunung shaolin"
