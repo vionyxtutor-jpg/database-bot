@@ -4024,7 +4024,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1796998007727,
+      "lastRegen": 1797073646698,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -9001,7 +9001,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1797072976131,
+      "lastRegen": 1797073639210,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -110205,7 +110205,7 @@
       "stats": {
         "daily": {
           "62895359645055@s.whatsapp.net": 5,
-          "6283143470871@s.whatsapp.net": 156,
+          "6283143470871@s.whatsapp.net": 157,
           "6282398576427@s.whatsapp.net": 6,
           "6287749101381@s.whatsapp.net": 79,
           "62895400317979@s.whatsapp.net": 5,
@@ -110228,7 +110228,7 @@
           "62895413270903@s.whatsapp.net": 14,
           "6285726189430@s.whatsapp.net": 5,
           "6285773227302@s.whatsapp.net": 44,
-          "6283125090997@s.whatsapp.net": 112,
+          "6283125090997@s.whatsapp.net": 113,
           "628216548847@s.whatsapp.net": 5,
           "6285821317576@s.whatsapp.net": 27,
           "6281994522056@s.whatsapp.net": 5,
@@ -110621,7 +110621,7 @@
         },
         "weekly": {
           "62895359645055@s.whatsapp.net": 5,
-          "6283143470871@s.whatsapp.net": 156,
+          "6283143470871@s.whatsapp.net": 157,
           "6282398576427@s.whatsapp.net": 6,
           "6287749101381@s.whatsapp.net": 79,
           "62895400317979@s.whatsapp.net": 5,
@@ -110644,7 +110644,7 @@
           "62895413270903@s.whatsapp.net": 14,
           "6285726189430@s.whatsapp.net": 5,
           "6285773227302@s.whatsapp.net": 44,
-          "6283125090997@s.whatsapp.net": 112,
+          "6283125090997@s.whatsapp.net": 113,
           "628216548847@s.whatsapp.net": 5,
           "6285821317576@s.whatsapp.net": 27,
           "6281994522056@s.whatsapp.net": 5,
@@ -111042,12 +111042,7 @@
       "autoclose": true,
       "closeTime": "22:00",
       "openTime": "05:00",
-      "afk": {
-        "6283143470871@s.whatsapp.net": {
-          "time": 1796998185558,
-          "reason": "mau bobo takut di seleding @237598345810169"
-        }
-      },
+      "afk": {},
       "antisticker": false,
       "antimediapic": false,
       "antimediavid": false,
