@@ -3,5 +3,12 @@
   "groups": {},
   "antilink": {},
   "sewa": [],
-  "premium": []
+  "premium": [],
+  "_sewaMigrated": true,
+  "_premiumMigrated": true,
+  "_promoPlan": {
+    "date": "2026-12-12",
+    "targetMin": 1330,
+    "sent": false
+  }
 }
