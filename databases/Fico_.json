@@ -470,7 +470,7 @@
       "premiumTime": 0
     },
     "6283130970151@s.whatsapp.net": {
-      "exp": 20,
+      "exp": 25,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -480,7 +480,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797089471600,
+      "lastRegen": 1797090522390,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -1782,7 +1782,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797090007055,
+      "lastRegen": 1797090432196,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -2270,14 +2270,14 @@
         "daily": {
           "6287828312322@s.whatsapp.net": 2,
           "6285123721750@s.whatsapp.net": 1,
-          "6285747337952@s.whatsapp.net": 3,
-          "62895601264411@s.whatsapp.net": 2
+          "6285747337952@s.whatsapp.net": 6,
+          "62895601264411@s.whatsapp.net": 5
         },
         "weekly": {
           "6287828312322@s.whatsapp.net": 2,
           "6285123721750@s.whatsapp.net": 1,
-          "6285747337952@s.whatsapp.net": 3,
-          "62895601264411@s.whatsapp.net": 2
+          "6285747337952@s.whatsapp.net": 6,
+          "62895601264411@s.whatsapp.net": 5
         }
       },
       "welcome": false,
@@ -2330,10 +2330,10 @@
     "120363404538829917@g.us": {
       "stats": {
         "daily": {
-          "6283130970151@s.whatsapp.net": 10
+          "6283130970151@s.whatsapp.net": 13
         },
         "weekly": {
-          "6283130970151@s.whatsapp.net": 10
+          "6283130970151@s.whatsapp.net": 13
         }
       },
       "welcome": false,
