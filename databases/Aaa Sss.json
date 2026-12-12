@@ -11,7 +11,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797119310486,
+      "lastRegen": 1797119669317,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -435,7 +435,7 @@
       "premiumTime": 0
     },
     "6283829962800@s.whatsapp.net": {
-      "exp": 5,
+      "exp": 10,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -656,14 +656,14 @@
     "120363415058356296@g.us": {
       "stats": {
         "daily": {
-          "6285123770809@s.whatsapp.net": 3,
+          "6285123770809@s.whatsapp.net": 4,
           "6282364197783@s.whatsapp.net": 1,
-          "6283829962800@s.whatsapp.net": 1
+          "6283829962800@s.whatsapp.net": 2
         },
         "weekly": {
-          "6285123770809@s.whatsapp.net": 3,
+          "6285123770809@s.whatsapp.net": 4,
           "6282364197783@s.whatsapp.net": 1,
-          "6283829962800@s.whatsapp.net": 1
+          "6283829962800@s.whatsapp.net": 2
         }
       },
       "welcome": false,
@@ -683,7 +683,8 @@
       "antitagsw": false,
       "antitagswkick": false,
       "blacklist": [],
-      "warn": {}
+      "warn": {},
+      "welcomeText": "𝐖𝐄𝐋𝐂𝐎𝐌𝐄 𝐓𝐎 𝐒𝐀𝐍𝐓𝐀𝐘 𝐀𝐑𝐄𝐀\n\n• 𝐈𝐍𝐓𝐑𝐎\n________________________\n𝐍𝐀𝐌𝐀 :\n𝐍𝐈𝐂𝐊𝐍𝐀𝐌𝐄 :\n𝐔𝐌𝐔𝐑 :\n𝐀𝐒𝐊𝐎𝐓 :\n𝐆𝐄𝐍𝐃𝐄𝐑 :\n________________________\n\n• 𝐒𝐄𝐌𝐎𝐆𝐀 𝐁𝐄𝐓𝐀𝐇 𝐃𝐈 𝐒𝐀𝐍𝐓𝐀𝐘 𝐀𝐑𝐄𝐀\n\n• 📍𝐖𝐀𝐉𝐈𝐁 𝐁𝐀𝐂𝐀 𝐃𝐄𝐊𝐒 𝐘𝐀𝐇📍"
     }
   },
   "antilink": {
