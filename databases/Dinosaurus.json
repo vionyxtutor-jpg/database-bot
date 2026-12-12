@@ -2260,7 +2260,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1797036949030,
+      "lastRegen": 1797037273977,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -95377,7 +95377,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797036952610,
+      "lastRegen": 1797037276073,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -109661,16 +109661,16 @@
     "120363409371640021@g.us": {
       "stats": {
         "daily": {
-          "6285755536055@s.whatsapp.net": 28,
+          "6285755536055@s.whatsapp.net": 29,
           "6282135318890@s.whatsapp.net": 109,
-          "6285181559490@s.whatsapp.net": 9,
+          "6285181559490@s.whatsapp.net": 10,
           "6289674143020@s.whatsapp.net": 83,
           "6281385283687@s.whatsapp.net": 126
         },
         "weekly": {
-          "6285755536055@s.whatsapp.net": 28,
+          "6285755536055@s.whatsapp.net": 29,
           "6282135318890@s.whatsapp.net": 109,
-          "6285181559490@s.whatsapp.net": 9,
+          "6285181559490@s.whatsapp.net": 10,
           "6289674143020@s.whatsapp.net": 83,
           "6281385283687@s.whatsapp.net": 126
         }
