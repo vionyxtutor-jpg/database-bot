@@ -470,7 +470,7 @@
       "premiumTime": 0
     },
     "6283130970151@s.whatsapp.net": {
-      "exp": 0,
+      "exp": 20,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -480,7 +480,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797086453155,
+      "lastRegen": 1797089471600,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -2107,6 +2107,34 @@
       "antitagswkick": false,
       "blacklist": [],
       "warn": {}
+    },
+    "120363404538829917@g.us": {
+      "stats": {
+        "daily": {
+          "6283130970151@s.whatsapp.net": 10
+        },
+        "weekly": {
+          "6283130970151@s.whatsapp.net": 10
+        }
+      },
+      "welcome": false,
+      "goodbye": false,
+      "mute": false,
+      "autoclose": false,
+      "closeTime": null,
+      "openTime": null,
+      "afk": {},
+      "antisticker": false,
+      "antimediapic": false,
+      "antimediavid": false,
+      "antivoice": false,
+      "antidocument": false,
+      "antiviewonce": false,
+      "antitoxic": false,
+      "antitagsw": false,
+      "antitagswkick": false,
+      "blacklist": [],
+      "warn": {}
     }
   },
   "antilink": {
@@ -2141,6 +2169,16 @@
       "all": false
     },
     "120363349727352838@g.us": {
+      "gc": false,
+      "ch": false,
+      "ig": false,
+      "tg": false,
+      "tw": false,
+      "tt": false,
+      "fb": false,
+      "all": false
+    },
+    "120363404538829917@g.us": {
       "gc": false,
       "ch": false,
       "ig": false,
