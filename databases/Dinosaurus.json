@@ -19650,7 +19650,7 @@
       "gameWinsDate": ""
     },
     "6285752565003@s.whatsapp.net": {
-      "exp": 0,
+      "exp": 5,
       "level": 1,
       "money": 0,
       "role": "🌱 Pemula",
@@ -19858,7 +19858,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1797088886738,
+      "lastRegen": 1797089807163,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -28823,7 +28823,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1797086461791,
+      "lastRegen": 1797089818657,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -112900,7 +112900,7 @@
           "60138475378@s.whatsapp.net": 42,
           "628131665959@s.whatsapp.net": 642,
           "6285647404015@s.whatsapp.net": 7,
-          "6283136785328@s.whatsapp.net": 628,
+          "6283136785328@s.whatsapp.net": 629,
           "6285189409462@s.whatsapp.net": 8,
           "6282233138236@s.whatsapp.net": 33,
           "628197524116@s.whatsapp.net": 43,
@@ -113322,7 +113322,7 @@
           "60138475378@s.whatsapp.net": 42,
           "628131665959@s.whatsapp.net": 642,
           "6285647404015@s.whatsapp.net": 7,
-          "6283136785328@s.whatsapp.net": 628,
+          "6283136785328@s.whatsapp.net": 629,
           "6285189409462@s.whatsapp.net": 8,
           "6282233138236@s.whatsapp.net": 33,
           "628197524116@s.whatsapp.net": 43,
@@ -113704,7 +113704,7 @@
           "6281396229094@s.whatsapp.net": 42,
           "6285282028881@s.whatsapp.net": 1,
           "6281316047292@s.whatsapp.net": 19,
-          "6285752565003@s.whatsapp.net": 19,
+          "6285752565003@s.whatsapp.net": 22,
           "6285864580922@s.whatsapp.net": 324,
           "6285697454675@s.whatsapp.net": 2,
           "6282117939486@s.whatsapp.net": 49,
@@ -113749,7 +113749,7 @@
           "6281396229094@s.whatsapp.net": 42,
           "6285282028881@s.whatsapp.net": 1,
           "6281316047292@s.whatsapp.net": 19,
-          "6285752565003@s.whatsapp.net": 19,
+          "6285752565003@s.whatsapp.net": 22,
           "6285864580922@s.whatsapp.net": 324,
           "6285697454675@s.whatsapp.net": 2,
           "6282117939486@s.whatsapp.net": 49,
@@ -113808,6 +113808,10 @@
         "6285182141095@s.whatsapp.net": {
           "time": 1797089754990,
           "reason": "mau tidur"
+        },
+        "6285752565003@s.whatsapp.net": {
+          "time": 1797089819488,
+          "reason": "mw slipkol"
         }
       },
       "antisticker": false,
