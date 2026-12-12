@@ -1,7 +1,7 @@
 {
   "users": {
     "6282135318890@s.whatsapp.net": {
-      "exp": 34873,
+      "exp": 34883,
       "level": 36,
       "money": 11005203,
       "role": "🌙 Penjaga Malam",
@@ -212,7 +212,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1797082263253,
+      "lastRegen": 1797082793520,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -110673,7 +110673,7 @@
     "120363427213259333@g.us": {
       "stats": {
         "daily": {
-          "6282135318890@s.whatsapp.net": 581,
+          "6282135318890@s.whatsapp.net": 583,
           "6285123721601@s.whatsapp.net": 1436,
           "6289676902300@s.whatsapp.net": 107,
           "6285147519536@s.whatsapp.net": 135,
@@ -110684,7 +110684,7 @@
           "6285602531403@s.whatsapp.net": 6
         },
         "weekly": {
-          "6282135318890@s.whatsapp.net": 581,
+          "6282135318890@s.whatsapp.net": 583,
           "6285123721601@s.whatsapp.net": 1436,
           "6289676902300@s.whatsapp.net": 107,
           "6285147519536@s.whatsapp.net": 135,
