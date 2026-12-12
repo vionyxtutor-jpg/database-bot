@@ -22065,7 +22065,7 @@
       "gameWinsDate": ""
     },
     "6285182141095@s.whatsapp.net": {
-      "exp": 0,
+      "exp": 5,
       "level": 1,
       "money": 0,
       "role": "🌱 Pemula",
@@ -22273,7 +22273,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1797049972669,
+      "lastRegen": 1797089754987,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -113714,7 +113714,7 @@
           "6282164602573@s.whatsapp.net": 3,
           "6285850477521@s.whatsapp.net": 1,
           "6281545662106@s.whatsapp.net": 66,
-          "6285182141095@s.whatsapp.net": 2,
+          "6285182141095@s.whatsapp.net": 3,
           "628987505304@s.whatsapp.net": 3,
           "6282298134538@s.whatsapp.net": 10,
           "6282135318890@s.whatsapp.net": 14,
@@ -113759,7 +113759,7 @@
           "6282164602573@s.whatsapp.net": 3,
           "6285850477521@s.whatsapp.net": 1,
           "6281545662106@s.whatsapp.net": 66,
-          "6285182141095@s.whatsapp.net": 2,
+          "6285182141095@s.whatsapp.net": 3,
           "628987505304@s.whatsapp.net": 3,
           "6282298134538@s.whatsapp.net": 10,
           "6282135318890@s.whatsapp.net": 14,
@@ -113804,6 +113804,10 @@
         "6282312737163@s.whatsapp.net": {
           "time": 1797089449574,
           "reason": "𝗧𝗮𝗻𝗽𝗮 𝗮𝗹𝗮𝘀𝗮𝗻"
+        },
+        "6285182141095@s.whatsapp.net": {
+          "time": 1797089754990,
+          "reason": "mau tidur"
         }
       },
       "antisticker": false,
