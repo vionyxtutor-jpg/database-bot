@@ -1313,7 +1313,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797174021160,
+      "lastRegen": 1797176996169,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -3115,6 +3115,34 @@
       "antitagswkick": false,
       "blacklist": [],
       "warn": {}
+    },
+    "120363411138156179@g.us": {
+      "stats": {
+        "daily": {
+          "6281292722653@s.whatsapp.net": 1
+        },
+        "weekly": {
+          "6281292722653@s.whatsapp.net": 1
+        }
+      },
+      "welcome": false,
+      "goodbye": false,
+      "mute": false,
+      "autoclose": false,
+      "closeTime": null,
+      "openTime": null,
+      "afk": {},
+      "antisticker": false,
+      "antimediapic": false,
+      "antimediavid": false,
+      "antivoice": false,
+      "antidocument": false,
+      "antiviewonce": false,
+      "antitoxic": false,
+      "antitagsw": false,
+      "antitagswkick": false,
+      "blacklist": [],
+      "warn": {}
     }
   },
   "antilink": {
@@ -3129,6 +3157,16 @@
       "all": false
     },
     "120363427745230540@g.us": {
+      "gc": false,
+      "ch": false,
+      "ig": false,
+      "tg": false,
+      "tw": false,
+      "tt": false,
+      "fb": false,
+      "all": false
+    },
+    "120363411138156179@g.us": {
       "gc": false,
       "ch": false,
       "ig": false,
