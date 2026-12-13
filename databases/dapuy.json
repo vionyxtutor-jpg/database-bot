@@ -1303,7 +1303,7 @@
       "premiumTime": 0
     },
     "6283114079844@s.whatsapp.net": {
-      "exp": 15,
+      "exp": 20,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -1313,7 +1313,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797146407299,
+      "lastRegen": 1797175788857,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -3798,7 +3798,7 @@
           "6285126220709@s.whatsapp.net": 26,
           "628134759566@s.whatsapp.net": 79,
           "6283144265983@s.whatsapp.net": 37,
-          "6283114079844@s.whatsapp.net": 46
+          "6283114079844@s.whatsapp.net": 48
         },
         "weekly": {
           "6289680296999@s.whatsapp.net": 1,
@@ -3807,7 +3807,7 @@
           "6285126220709@s.whatsapp.net": 26,
           "628134759566@s.whatsapp.net": 79,
           "6283144265983@s.whatsapp.net": 37,
-          "6283114079844@s.whatsapp.net": 46
+          "6283114079844@s.whatsapp.net": 48
         }
       },
       "welcome": false,
