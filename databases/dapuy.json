@@ -445,7 +445,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797131431533,
+      "lastRegen": 1797132573448,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -1530,7 +1530,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797132192912,
+      "lastRegen": 1797132493075,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -1747,7 +1747,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797132101702,
+      "lastRegen": 1797132537254,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -2171,17 +2171,17 @@
       "premiumTime": 0
     },
     "6285607377513@s.whatsapp.net": {
-      "exp": 989,
+      "exp": 1009,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 33839,
       "chip": 0,
       "bank": 0,
-      "health": 199,
+      "health": 200,
       "maxHealth": 200,
-      "stamina": 268,
+      "stamina": 270,
       "maxStamina": 300,
-      "lastRegen": 1797132132244,
+      "lastRegen": 1797132478937,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -2423,7 +2423,7 @@
       }
     },
     "6283130206532@s.whatsapp.net": {
-      "exp": 263,
+      "exp": 268,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 32077,
@@ -2925,7 +2925,7 @@
       "stats": {
         "daily": {
           "6289680296999@s.whatsapp.net": 1,
-          "639464097504@s.whatsapp.net": 182,
+          "639464097504@s.whatsapp.net": 183,
           "6289678587087@s.whatsapp.net": 80,
           "6285126220709@s.whatsapp.net": 26,
           "628134759566@s.whatsapp.net": 67,
@@ -2934,7 +2934,7 @@
         },
         "weekly": {
           "6289680296999@s.whatsapp.net": 1,
-          "639464097504@s.whatsapp.net": 182,
+          "639464097504@s.whatsapp.net": 183,
           "6289678587087@s.whatsapp.net": 80,
           "6285126220709@s.whatsapp.net": 26,
           "628134759566@s.whatsapp.net": 67,
@@ -2964,22 +2964,22 @@
     "120363429534141450@g.us": {
       "stats": {
         "daily": {
-          "6285823042221@s.whatsapp.net": 8,
-          "628984582474@s.whatsapp.net": 40,
+          "6285823042221@s.whatsapp.net": 16,
+          "628984582474@s.whatsapp.net": 49,
           "6285126220709@s.whatsapp.net": 53,
-          "6285151203890@s.whatsapp.net": 231,
-          "6285607377513@s.whatsapp.net": 243,
-          "6283130206532@s.whatsapp.net": 47,
+          "6285151203890@s.whatsapp.net": 234,
+          "6285607377513@s.whatsapp.net": 257,
+          "6283130206532@s.whatsapp.net": 49,
           "6283144265983@s.whatsapp.net": 2,
           "6283112210937@s.whatsapp.net": 1
         },
         "weekly": {
-          "6285823042221@s.whatsapp.net": 8,
-          "628984582474@s.whatsapp.net": 40,
+          "6285823042221@s.whatsapp.net": 16,
+          "628984582474@s.whatsapp.net": 49,
           "6285126220709@s.whatsapp.net": 53,
-          "6285151203890@s.whatsapp.net": 231,
-          "6285607377513@s.whatsapp.net": 243,
-          "6283130206532@s.whatsapp.net": 47,
+          "6285151203890@s.whatsapp.net": 234,
+          "6285607377513@s.whatsapp.net": 257,
+          "6283130206532@s.whatsapp.net": 49,
           "6283144265983@s.whatsapp.net": 2,
           "6283112210937@s.whatsapp.net": 1
         }
