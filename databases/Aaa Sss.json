@@ -3345,7 +3345,7 @@
       "stats": {
         "daily": {
           "6285123770809@s.whatsapp.net": 14,
-          "6282364197783@s.whatsapp.net": 200,
+          "6282364197783@s.whatsapp.net": 206,
           "6283829962800@s.whatsapp.net": 191,
           "6282396182871@s.whatsapp.net": 213,
           "6287787276919@s.whatsapp.net": 12,
@@ -3356,12 +3356,12 @@
           "6283862411822@s.whatsapp.net": 99,
           "6283157772314@s.whatsapp.net": 26,
           "6283832887748@s.whatsapp.net": 4,
-          "6285143937285@s.whatsapp.net": 21,
-          "6281312189945@s.whatsapp.net": 19
+          "6285143937285@s.whatsapp.net": 24,
+          "6281312189945@s.whatsapp.net": 21
         },
         "weekly": {
           "6285123770809@s.whatsapp.net": 14,
-          "6282364197783@s.whatsapp.net": 200,
+          "6282364197783@s.whatsapp.net": 206,
           "6283829962800@s.whatsapp.net": 191,
           "6282396182871@s.whatsapp.net": 213,
           "6287787276919@s.whatsapp.net": 12,
@@ -3372,8 +3372,8 @@
           "6283862411822@s.whatsapp.net": 99,
           "6283157772314@s.whatsapp.net": 26,
           "6283832887748@s.whatsapp.net": 4,
-          "6285143937285@s.whatsapp.net": 21,
-          "6281312189945@s.whatsapp.net": 19
+          "6285143937285@s.whatsapp.net": 24,
+          "6281312189945@s.whatsapp.net": 21
         }
       },
       "welcome": true,
