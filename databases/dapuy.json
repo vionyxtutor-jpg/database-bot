@@ -435,7 +435,7 @@
       "premiumTime": 0
     },
     "639464097504@s.whatsapp.net": {
-      "exp": 80,
+      "exp": 85,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -445,7 +445,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797123855934,
+      "lastRegen": 1797124161468,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -879,7 +879,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797123554657,
+      "lastRegen": 1797124059699,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -1303,7 +1303,7 @@
       "premiumTime": 0
     },
     "6283114079844@s.whatsapp.net": {
-      "exp": 0,
+      "exp": 10,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -1313,7 +1313,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797123851778,
+      "lastRegen": 1797124152440,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -1553,21 +1553,21 @@
       "stats": {
         "daily": {
           "6289680296999@s.whatsapp.net": 1,
-          "639464097504@s.whatsapp.net": 165,
+          "639464097504@s.whatsapp.net": 181,
           "6289678587087@s.whatsapp.net": 80,
           "6285126220709@s.whatsapp.net": 26,
-          "628134759566@s.whatsapp.net": 60,
+          "628134759566@s.whatsapp.net": 67,
           "6283144265983@s.whatsapp.net": 15,
-          "6283114079844@s.whatsapp.net": 24
+          "6283114079844@s.whatsapp.net": 36
         },
         "weekly": {
           "6289680296999@s.whatsapp.net": 1,
-          "639464097504@s.whatsapp.net": 165,
+          "639464097504@s.whatsapp.net": 181,
           "6289678587087@s.whatsapp.net": 80,
           "6285126220709@s.whatsapp.net": 26,
-          "628134759566@s.whatsapp.net": 60,
+          "628134759566@s.whatsapp.net": 67,
           "6283144265983@s.whatsapp.net": 15,
-          "6283114079844@s.whatsapp.net": 24
+          "6283114079844@s.whatsapp.net": 36
         }
       },
       "welcome": false,
@@ -1638,6 +1638,12 @@
       "id": "120363432393619830@g.us",
       "key": "ana",
       "response": "mnmeklu bau",
+      "url": null
+    },
+    {
+      "id": "120363432393619830@g.us",
+      "key": "rizu",
+      "response": "kotekote",
       "url": null
     }
   ],
