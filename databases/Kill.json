@@ -11,7 +11,7 @@
       "maxHealth": 250,
       "stamina": 400,
       "maxStamina": 400,
-      "lastRegen": 1797174407226,
+      "lastRegen": 1797175058576,
       "sword": 1,
       "sworddurability": 60,
       "armor": 0,
@@ -259,31 +259,31 @@
       "lastTaxy": 1797173939123
     },
     "6282137082711@s.whatsapp.net": {
-      "exp": 16697,
-      "level": 19,
-      "role": "🌋 Penantang Api",
-      "money": 18351975,
+      "exp": 8032,
+      "level": 20,
+      "role": "⚡ Penunggang Petir",
+      "money": 18012229,
       "chip": 0,
       "bank": 0,
-      "health": 290,
-      "maxHealth": 290,
-      "stamina": 430,
-      "maxStamina": 480,
-      "lastRegen": 1797174453540,
-      "sword": 0,
-      "sworddurability": 0,
-      "armor": 0,
-      "armordurability": 0,
+      "health": 265,
+      "maxHealth": 295,
+      "stamina": 325,
+      "maxStamina": 490,
+      "lastRegen": 1797174766742,
+      "sword": 1,
+      "sworddurability": 39,
+      "armor": 1,
+      "armordurability": 50,
       "pickaxe": 1,
       "pickaxedurability": 55,
       "axe": 1,
       "axedurability": 56,
-      "fishingrod": 0,
-      "fishingroddurability": 0,
-      "pet": "",
+      "fishingrod": 1,
+      "fishingroddurability": 56,
+      "pet": "naga",
       "pasangan": "628132933814@s.whatsapp.net",
-      "lastberburu": 0,
-      "lastfishing": 0,
+      "lastberburu": 1797174937931,
+      "lastfishing": 1797174960423,
       "lasthunter": 0,
       "lastadventure": 0,
       "lastadventurepet": 0,
@@ -293,19 +293,19 @@
       "membunuh": 1797174640780,
       "lastopen": 0,
       "lastTomoney": 0,
-      "judilast": 0,
+      "judilast": 1797174730926,
       "rpgdaily": 1797173983832,
       "rpghourly": 1797173978927,
       "rpgweekly": 1797173986021,
       "rpgmonthly": 1797173988725,
       "rpgyearly": 1797173992037,
       "streakdaily": 1,
-      "ngelonte": 0,
+      "ngelonte": 1797174935448,
       "ngewe": 1797174584907,
       "ojekk": 1797174021513,
       "nambang": 1797174495521,
       "nebang": 1797174464387,
-      "lastDungeon": 0,
+      "lastDungeon": 1797175029580,
       "lastDuel": 0,
       "lastCrimeAt": 0,
       "crimeBounty": 0,
@@ -323,9 +323,9 @@
       "mythic": 7,
       "potion": 2,
       "trash": 4,
-      "wood": 1,
-      "rock": 5,
-      "string": 0,
+      "wood": 3,
+      "rock": 1,
+      "string": 10,
       "iron": 1,
       "gold": 0,
       "emerald": 0,
@@ -335,7 +335,7 @@
       "kaleng": 0,
       "kardus": 1,
       "herb": 0,
-      "bait": 0,
+      "bait": 99,
       "ayam": 0,
       "kambing": 0,
       "sapi": 0,
@@ -348,9 +348,9 @@
       "panda": 0,
       "gajah": 0,
       "buaya": 0,
-      "fish": 0,
+      "fish": 3,
       "paus": 0,
-      "ikan": 0,
+      "ikan": 1,
       "lele": 0,
       "bawal": 0,
       "nila": 0,
@@ -394,7 +394,7 @@
       "supbuaya": 0,
       "steakpaus": 0,
       "kepitingpadang": 0,
-      "naga": 0,
+      "naga": 1,
       "nagaexp": 0,
       "nagastamina": 100,
       "phonix": 0,
@@ -417,8 +417,8 @@
       "sayur": 4,
       "buah": 1,
       "ikanKolam": 0,
-      "beastHide": 0,
-      "beastBone": 0,
+      "beastHide": 1,
+      "beastBone": 1,
       "rareMeat": 0,
       "upgrades": {
         "atk": 0,
@@ -469,8 +469,8 @@
       "lastMonthly": 0,
       "lastYearly": 0,
       "totalMining": 1,
-      "totalHunting": 0,
-      "totalFishing": 0,
+      "totalHunting": 1,
+      "totalFishing": 1,
       "totalWood": 1,
       "totalWork": 5,
       "totalMulung": 1,
@@ -487,12 +487,16 @@
       "ladang": [],
       "kandang": {},
       "stocks": {},
-      "achievements": [],
+      "achievements": [
+        "first_million",
+        "sultan",
+        "married"
+      ],
       "title": "",
       "guild": "",
       "rumah": 0,
       "kendaraan": 0,
-      "towerFloor": 1,
+      "towerFloor": 2,
       "debt": 0,
       "deposito": {
         "amount": 0,
@@ -504,20 +508,23 @@
       "nikahDengan": "628132933814@s.whatsapp.net",
       "dailyQuest": {
         "date": "2026-12-13",
-        "work": 6,
-        "gather": 3,
-        "trade": 2,
+        "work": 7,
+        "gather": 5,
+        "trade": 5,
         "claimed": false
       },
       "lastKurir": 1797174019057,
       "lastTaxy": 1797174024271,
-      "cincin": 0
+      "cincin": 0,
+      "totalSedekah": 50000,
+      "lastTower": 1797174881892,
+      "bebek": 1
     },
     "6289684170055@s.whatsapp.net": {
       "exp": 0,
       "level": 1,
       "role": "🌱 Pemula",
-      "money": 10000,
+      "money": 60000,
       "chip": 0,
       "bank": 0,
       "health": 200,
@@ -678,7 +685,10 @@
       "upgrades": {
         "atk": 0,
         "def": 0,
-        "hp": 0
+        "hp": 0,
+        "stamina": 0,
+        "ladang": 0,
+        "kandang": 0
       },
       "skill": null,
       "referalCode": null,
@@ -728,7 +738,39 @@
       "totalMulung": 0,
       "totalCook": 0,
       "premium": false,
-      "premiumTime": 0
+      "premiumTime": 0,
+      "enchants": {
+        "sword": 0,
+        "armor": 0,
+        "pickaxe": 0,
+        "axe": 0,
+        "fishingrod": 0
+      },
+      "ladang": [],
+      "kandang": {},
+      "stocks": {},
+      "achievements": [],
+      "title": "",
+      "guild": "",
+      "rumah": 0,
+      "kendaraan": 0,
+      "towerFloor": 1,
+      "debt": 0,
+      "deposito": {
+        "amount": 0,
+        "matureAt": 0
+      },
+      "hokiCharges": 0,
+      "jailUntil": 0,
+      "loveLevel": 0,
+      "nikahDengan": "",
+      "dailyQuest": {
+        "date": "2026-12-13",
+        "work": 0,
+        "gather": 0,
+        "trade": 0,
+        "claimed": false
+      }
     }
   },
   "groups": {
@@ -736,11 +778,11 @@
       "stats": {
         "daily": {
           "628132933814@s.whatsapp.net": 50,
-          "6282137082711@s.whatsapp.net": 47
+          "6282137082711@s.whatsapp.net": 85
         },
         "weekly": {
           "628132933814@s.whatsapp.net": 50,
-          "6282137082711@s.whatsapp.net": 47
+          "6282137082711@s.whatsapp.net": 85
         }
       },
       "welcome": false,
@@ -765,10 +807,96 @@
     "120363164148271840@g.us": {
       "stats": {
         "daily": {
-          "6289684170055@s.whatsapp.net": 1
+          "6289684170055@s.whatsapp.net": 1,
+          "628132933814@s.whatsapp.net": 1
         },
         "weekly": {
-          "6289684170055@s.whatsapp.net": 1
+          "6289684170055@s.whatsapp.net": 1,
+          "628132933814@s.whatsapp.net": 1
+        }
+      },
+      "welcome": false,
+      "goodbye": false,
+      "mute": false,
+      "autoclose": false,
+      "closeTime": null,
+      "openTime": null,
+      "afk": {},
+      "antisticker": false,
+      "antimediapic": false,
+      "antimediavid": false,
+      "antivoice": false,
+      "antidocument": false,
+      "antiviewonce": false,
+      "antitoxic": false,
+      "antitagsw": false,
+      "antitagswkick": false,
+      "blacklist": [],
+      "warn": {}
+    },
+    "6281329946328-1586173750@g.us": {
+      "stats": {
+        "daily": {
+          "628132933814@s.whatsapp.net": 1
+        },
+        "weekly": {
+          "628132933814@s.whatsapp.net": 1
+        }
+      },
+      "welcome": false,
+      "goodbye": false,
+      "mute": false,
+      "autoclose": false,
+      "closeTime": null,
+      "openTime": null,
+      "afk": {},
+      "antisticker": false,
+      "antimediapic": false,
+      "antimediavid": false,
+      "antivoice": false,
+      "antidocument": false,
+      "antiviewonce": false,
+      "antitoxic": false,
+      "antitagsw": false,
+      "antitagswkick": false,
+      "blacklist": [],
+      "warn": {}
+    },
+    "6289685816167-1624161407@g.us": {
+      "stats": {
+        "daily": {
+          "628132933814@s.whatsapp.net": 1
+        },
+        "weekly": {
+          "628132933814@s.whatsapp.net": 1
+        }
+      },
+      "welcome": false,
+      "goodbye": false,
+      "mute": false,
+      "autoclose": false,
+      "closeTime": null,
+      "openTime": null,
+      "afk": {},
+      "antisticker": false,
+      "antimediapic": false,
+      "antimediavid": false,
+      "antivoice": false,
+      "antidocument": false,
+      "antiviewonce": false,
+      "antitoxic": false,
+      "antitagsw": false,
+      "antitagswkick": false,
+      "blacklist": [],
+      "warn": {}
+    },
+    "120363423779462702@g.us": {
+      "stats": {
+        "daily": {
+          "628132933814@s.whatsapp.net": 1
+        },
+        "weekly": {
+          "628132933814@s.whatsapp.net": 1
         }
       },
       "welcome": false,
@@ -803,6 +931,36 @@
       "all": false
     },
     "120363164148271840@g.us": {
+      "gc": false,
+      "ch": false,
+      "ig": false,
+      "tg": false,
+      "tw": false,
+      "tt": false,
+      "fb": false,
+      "all": false
+    },
+    "6281329946328-1586173750@g.us": {
+      "gc": false,
+      "ch": false,
+      "ig": false,
+      "tg": false,
+      "tw": false,
+      "tt": false,
+      "fb": false,
+      "all": false
+    },
+    "6289685816167-1624161407@g.us": {
+      "gc": false,
+      "ch": false,
+      "ig": false,
+      "tg": false,
+      "tw": false,
+      "tt": false,
+      "fb": false,
+      "all": false
+    },
+    "120363423779462702@g.us": {
       "gc": false,
       "ch": false,
       "ig": false,
