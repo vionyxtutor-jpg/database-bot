@@ -3705,7 +3705,7 @@
           "6285215545233@s.whatsapp.net": 3,
           "628131798411@s.whatsapp.net": 1,
           "6288210433195@s.whatsapp.net": 1,
-          "6283172043272@s.whatsapp.net": 2,
+          "6283172043272@s.whatsapp.net": 3,
           "6285795056555@s.whatsapp.net": 1,
           "6282122620454@s.whatsapp.net": 1
         },
@@ -3721,7 +3721,7 @@
           "6285215545233@s.whatsapp.net": 3,
           "628131798411@s.whatsapp.net": 1,
           "6288210433195@s.whatsapp.net": 1,
-          "6283172043272@s.whatsapp.net": 2,
+          "6283172043272@s.whatsapp.net": 3,
           "6285795056555@s.whatsapp.net": 1,
           "6282122620454@s.whatsapp.net": 1
         }
@@ -3777,11 +3777,11 @@
       "stats": {
         "daily": {
           "6281292722653@s.whatsapp.net": 1,
-          "6283172043272@s.whatsapp.net": 2
+          "6283172043272@s.whatsapp.net": 3
         },
         "weekly": {
           "6281292722653@s.whatsapp.net": 1,
-          "6283172043272@s.whatsapp.net": 2
+          "6283172043272@s.whatsapp.net": 3
         }
       },
       "welcome": false,
@@ -3806,10 +3806,10 @@
     "120363404742944989@g.us": {
       "stats": {
         "daily": {
-          "6283172043272@s.whatsapp.net": 2
+          "6283172043272@s.whatsapp.net": 3
         },
         "weekly": {
-          "6283172043272@s.whatsapp.net": 2
+          "6283172043272@s.whatsapp.net": 3
         }
       },
       "welcome": false,
