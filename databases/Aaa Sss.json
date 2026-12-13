@@ -435,17 +435,17 @@
       "premiumTime": 0
     },
     "6283829962800@s.whatsapp.net": {
-      "exp": 176,
+      "exp": 416,
       "level": 1,
       "role": "🌱 Pemula",
-      "money": 10441,
+      "money": 13636,
       "chip": 0,
       "bank": 0,
       "health": 200,
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797121179926,
+      "lastRegen": 1797121493124,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -485,7 +485,7 @@
       "lastDuel": 0,
       "lastCrimeAt": 0,
       "crimeBounty": 0,
-      "gameWinsToday": 1,
+      "gameWinsToday": 7,
       "gameWinsDate": "2026-12-13",
       "spacemanActive": false,
       "spacemanBet": 0,
@@ -904,17 +904,17 @@
       "premiumTime": 0
     },
     "6282396182871@s.whatsapp.net": {
-      "exp": 5,
+      "exp": 157,
       "level": 1,
       "role": "🌱 Pemula",
-      "money": 10000,
+      "money": 12606,
       "chip": 0,
       "bank": 0,
       "health": 200,
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797120518818,
+      "lastRegen": 1797121638892,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -954,8 +954,8 @@
       "lastDuel": 0,
       "lastCrimeAt": 0,
       "crimeBounty": 0,
-      "gameWinsToday": 0,
-      "gameWinsDate": "",
+      "gameWinsToday": 6,
+      "gameWinsDate": "2026-12-13",
       "spacemanActive": false,
       "spacemanBet": 0,
       "spacemanStartTime": 0,
@@ -1127,14 +1127,14 @@
         "daily": {
           "6285123770809@s.whatsapp.net": 14,
           "6282364197783@s.whatsapp.net": 15,
-          "6283829962800@s.whatsapp.net": 56,
-          "6282396182871@s.whatsapp.net": 6
+          "6283829962800@s.whatsapp.net": 97,
+          "6282396182871@s.whatsapp.net": 17
         },
         "weekly": {
           "6285123770809@s.whatsapp.net": 14,
           "6282364197783@s.whatsapp.net": 15,
-          "6283829962800@s.whatsapp.net": 56,
-          "6282396182871@s.whatsapp.net": 6
+          "6283829962800@s.whatsapp.net": 97,
+          "6282396182871@s.whatsapp.net": 17
         }
       },
       "welcome": true,
