@@ -435,17 +435,17 @@
       "premiumTime": 0
     },
     "6283829962800@s.whatsapp.net": {
-      "exp": 657,
+      "exp": 891,
       "level": 3,
       "role": "🧭 Penjelajah",
-      "money": 141346,
+      "money": 139230,
       "chip": 0,
       "bank": 0,
       "health": 210,
       "maxHealth": 210,
-      "stamina": 320,
+      "stamina": 289,
       "maxStamina": 320,
-      "lastRegen": 1797122442714,
+      "lastRegen": 1797122750728,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -590,8 +590,8 @@
       "makanangriffin": 0,
       "makanankyubi": 0,
       "makanancentaur": 0,
-      "sayur": 0,
-      "buah": 0,
+      "sayur": 6,
+      "buah": 3,
       "ikanKolam": 0,
       "beastHide": 0,
       "beastBone": 0,
@@ -624,7 +624,7 @@
       "lastSampah": 0,
       "lastRoket": 0,
       "lastKoboy": 0,
-      "lastKebun": 0,
+      "lastKebun": 1797122614743,
       "lastKolam": 0,
       "lastDagang": 0,
       "lastBonus": 0,
@@ -664,23 +664,44 @@
         {
           "crop": "padi",
           "plantedAt": 1797122232278,
-          "readyAt": 1797124260173,
+          "readyAt": 1797123498106,
           "watered": true,
-          "fertilized": false
+          "fertilized": true
         },
         {
           "crop": "padi",
           "plantedAt": 1797122232278,
-          "readyAt": 1797124260173,
+          "readyAt": 1797123498106,
           "watered": true,
-          "fertilized": false
+          "fertilized": true
         },
         {
           "crop": "padi",
           "plantedAt": 1797122232278,
-          "readyAt": 1797124260173,
+          "readyAt": 1797123498106,
           "watered": true,
-          "fertilized": false
+          "fertilized": true
+        },
+        {
+          "crop": "jagung",
+          "plantedAt": 1797122693632,
+          "readyAt": 1797124065872,
+          "watered": true,
+          "fertilized": true
+        },
+        {
+          "crop": "jagung",
+          "plantedAt": 1797122693632,
+          "readyAt": 1797124065872,
+          "watered": true,
+          "fertilized": true
+        },
+        {
+          "crop": "jagung",
+          "plantedAt": 1797122693632,
+          "readyAt": 1797124065872,
+          "watered": true,
+          "fertilized": true
         }
       ],
       "kandang": {},
@@ -703,14 +724,16 @@
       "dailyQuest": {
         "date": "2026-12-13",
         "work": 6,
-        "gather": 1,
-        "trade": 3,
+        "gather": 2,
+        "trade": 5,
         "claimed": false
       },
       "bibitpadi": 0,
       "lastKurir": 1797122354942,
       "lastTaxy": 1797122442717,
-      "lastTidur": 1797122571517
+      "lastTidur": 1797122571517,
+      "bibitjagung": 0,
+      "pupuk": 0
     },
     "120363407956367339@newsletter": {
       "exp": 0,
@@ -1153,13 +1176,13 @@
         "daily": {
           "6285123770809@s.whatsapp.net": 14,
           "6282364197783@s.whatsapp.net": 16,
-          "6283829962800@s.whatsapp.net": 142,
+          "6283829962800@s.whatsapp.net": 155,
           "6282396182871@s.whatsapp.net": 17
         },
         "weekly": {
           "6285123770809@s.whatsapp.net": 14,
           "6282364197783@s.whatsapp.net": 16,
-          "6283829962800@s.whatsapp.net": 142,
+          "6283829962800@s.whatsapp.net": 155,
           "6282396182871@s.whatsapp.net": 17
         }
       },
