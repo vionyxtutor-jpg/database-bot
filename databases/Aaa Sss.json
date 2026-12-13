@@ -963,7 +963,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797124556291,
+      "lastRegen": 1797136787244,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -1828,19 +1828,19 @@
           "6285123770809@s.whatsapp.net": 14,
           "6282364197783@s.whatsapp.net": 25,
           "6283829962800@s.whatsapp.net": 173,
-          "6282396182871@s.whatsapp.net": 18,
-          "6287787276919@s.whatsapp.net": 9,
+          "6282396182871@s.whatsapp.net": 28,
+          "6287787276919@s.whatsapp.net": 12,
           "6282330200088@s.whatsapp.net": 2,
-          "6282366260958@s.whatsapp.net": 3
+          "6282366260958@s.whatsapp.net": 12
         },
         "weekly": {
           "6285123770809@s.whatsapp.net": 14,
           "6282364197783@s.whatsapp.net": 25,
           "6283829962800@s.whatsapp.net": 173,
-          "6282396182871@s.whatsapp.net": 18,
-          "6287787276919@s.whatsapp.net": 9,
+          "6282396182871@s.whatsapp.net": 28,
+          "6287787276919@s.whatsapp.net": 12,
           "6282330200088@s.whatsapp.net": 2,
-          "6282366260958@s.whatsapp.net": 3
+          "6282366260958@s.whatsapp.net": 12
         }
       },
       "welcome": true,
@@ -1864,10 +1864,48 @@
       "welcomeText": "𝐖𝐄𝐋𝐂𝐎𝐌𝐄 𝐓𝐎 𝐒𝐀𝐍𝐓𝐀𝐘 𝐀𝐑𝐄𝐀\n\n• 𝐈𝐍𝐓𝐑𝐎\n________________________\n𝐍𝐀𝐌𝐀 :\n𝐍𝐈𝐂𝐊𝐍𝐀𝐌𝐄 :\n𝐔𝐌𝐔𝐑 :\n𝐀𝐒𝐊𝐎𝐓 :\n𝐆𝐄𝐍𝐃𝐄𝐑 :\n________________________\n\n• 𝐒𝐄𝐌𝐎𝐆𝐀 𝐁𝐄𝐓𝐀𝐇 𝐃𝐈 𝐒𝐀𝐍𝐓𝐀𝐘 𝐀𝐑𝐄𝐀\n\n• 📍𝐖𝐀𝐉𝐈𝐁 𝐁𝐀𝐂𝐀 𝐃𝐄𝐊𝐒 𝐘𝐀𝐇📍",
       "byeText": "SEMOGA TENANG DI ALAM SANA",
       "welcomeStyle": 2
+    },
+    "120363431523038782@g.us": {
+      "stats": {
+        "daily": {
+          "6282366260958@s.whatsapp.net": 1
+        },
+        "weekly": {
+          "6282366260958@s.whatsapp.net": 1
+        }
+      },
+      "welcome": false,
+      "goodbye": false,
+      "mute": false,
+      "autoclose": false,
+      "closeTime": null,
+      "openTime": null,
+      "afk": {},
+      "antisticker": false,
+      "antimediapic": false,
+      "antimediavid": false,
+      "antivoice": false,
+      "antidocument": false,
+      "antiviewonce": false,
+      "antitoxic": false,
+      "antitagsw": false,
+      "antitagswkick": false,
+      "blacklist": [],
+      "warn": {}
     }
   },
   "antilink": {
     "120363415058356296@g.us": {
+      "gc": false,
+      "ch": false,
+      "ig": false,
+      "tg": false,
+      "tw": false,
+      "tt": false,
+      "fb": false,
+      "all": false
+    },
+    "120363431523038782@g.us": {
       "gc": false,
       "ch": false,
       "ig": false,
@@ -1885,8 +1923,9 @@
   "_promoPlan": {
     "date": "2026-12-13",
     "targetMin": 700,
-    "sent": false
+    "sent": true
   },
   "responList": [],
-  "_responListMigrated": true
+  "_responListMigrated": true,
+  "_lastPromoAt": 1797136862383
 }
