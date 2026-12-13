@@ -435,15 +435,15 @@
       "premiumTime": 0
     },
     "6283829962800@s.whatsapp.net": {
-      "exp": 652,
+      "exp": 657,
       "level": 3,
       "role": "🧭 Penjelajah",
       "money": 141346,
       "chip": 0,
       "bank": 0,
-      "health": 195,
+      "health": 210,
       "maxHealth": 210,
-      "stamina": 275,
+      "stamina": 320,
       "maxStamina": 320,
       "lastRegen": 1797122442714,
       "sword": 0,
@@ -709,7 +709,8 @@
       },
       "bibitpadi": 0,
       "lastKurir": 1797122354942,
-      "lastTaxy": 1797122442717
+      "lastTaxy": 1797122442717,
+      "lastTidur": 1797122571517
     },
     "120363407956367339@newsletter": {
       "exp": 0,
@@ -1152,13 +1153,13 @@
         "daily": {
           "6285123770809@s.whatsapp.net": 14,
           "6282364197783@s.whatsapp.net": 16,
-          "6283829962800@s.whatsapp.net": 141,
+          "6283829962800@s.whatsapp.net": 142,
           "6282396182871@s.whatsapp.net": 17
         },
         "weekly": {
           "6285123770809@s.whatsapp.net": 14,
           "6282364197783@s.whatsapp.net": 16,
-          "6283829962800@s.whatsapp.net": 141,
+          "6283829962800@s.whatsapp.net": 142,
           "6282396182871@s.whatsapp.net": 17
         }
       },
