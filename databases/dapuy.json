@@ -435,7 +435,7 @@
       "premiumTime": 0
     },
     "639464097504@s.whatsapp.net": {
-      "exp": 65,
+      "exp": 80,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -1553,21 +1553,21 @@
       "stats": {
         "daily": {
           "6289680296999@s.whatsapp.net": 1,
-          "639464097504@s.whatsapp.net": 161,
+          "639464097504@s.whatsapp.net": 165,
           "6289678587087@s.whatsapp.net": 80,
           "6285126220709@s.whatsapp.net": 26,
           "628134759566@s.whatsapp.net": 60,
           "6283144265983@s.whatsapp.net": 15,
-          "6283114079844@s.whatsapp.net": 21
+          "6283114079844@s.whatsapp.net": 24
         },
         "weekly": {
           "6289680296999@s.whatsapp.net": 1,
-          "639464097504@s.whatsapp.net": 161,
+          "639464097504@s.whatsapp.net": 165,
           "6289678587087@s.whatsapp.net": 80,
           "6285126220709@s.whatsapp.net": 26,
           "628134759566@s.whatsapp.net": 60,
           "6283144265983@s.whatsapp.net": 15,
-          "6283114079844@s.whatsapp.net": 21
+          "6283114079844@s.whatsapp.net": 24
         }
       },
       "welcome": false,
@@ -1626,6 +1626,18 @@
       "id": "120363432393619830@g.us",
       "key": "nanad",
       "response": "Nanad bukanlah sekadar nama, tapi anugerah. Terlalu berharga untuk disamakan dengan yang lain, terlalu langka untuk ditemukan dua kali. Namanya mungkin sederhana, tapi levelnya di luar jangkauan. Maaf, tidak semua orang punya privilege untuk menjadi Nanad. Stay jealous, I guess.",
+      "url": null
+    },
+    {
+      "id": "120363432393619830@g.us",
+      "key": "yves",
+      "response": "yves memekli bau",
+      "url": null
+    },
+    {
+      "id": "120363432393619830@g.us",
+      "key": "ana",
+      "response": "mnmeklu bau",
       "url": null
     }
   ],
