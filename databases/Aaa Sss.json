@@ -435,17 +435,17 @@
       "premiumTime": 0
     },
     "6283829962800@s.whatsapp.net": {
-      "exp": 713,
+      "exp": 723,
       "level": 2,
       "role": "🪵 Pengelana",
-      "money": 31080,
+      "money": 28080,
       "chip": 0,
       "bank": 0,
-      "health": 195,
+      "health": 196,
       "maxHealth": 205,
-      "stamina": 275,
+      "stamina": 277,
       "maxStamina": 310,
-      "lastRegen": 1797121795406,
+      "lastRegen": 1797122135905,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -682,9 +682,10 @@
         "date": "2026-12-13",
         "work": 0,
         "gather": 1,
-        "trade": 0,
+        "trade": 2,
         "claimed": false
-      }
+      },
+      "bibitpadi": 2
     },
     "120363407956367339@newsletter": {
       "exp": 0,
@@ -1127,13 +1128,13 @@
         "daily": {
           "6285123770809@s.whatsapp.net": 14,
           "6282364197783@s.whatsapp.net": 15,
-          "6283829962800@s.whatsapp.net": 120,
+          "6283829962800@s.whatsapp.net": 122,
           "6282396182871@s.whatsapp.net": 17
         },
         "weekly": {
           "6285123770809@s.whatsapp.net": 14,
           "6282364197783@s.whatsapp.net": 15,
-          "6283829962800@s.whatsapp.net": 120,
+          "6283829962800@s.whatsapp.net": 122,
           "6282396182871@s.whatsapp.net": 17
         }
       },
