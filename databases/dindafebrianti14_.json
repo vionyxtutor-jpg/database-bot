@@ -1748,7 +1748,7 @@
           "6283897344145@s.whatsapp.net": 40,
           "6281223825678@s.whatsapp.net": 1,
           "6285195909177@s.whatsapp.net": 2,
-          "6285725462162@s.whatsapp.net": 1
+          "6285725462162@s.whatsapp.net": 2
         },
         "weekly": {
           "6285746507535@s.whatsapp.net": 44,
@@ -1758,7 +1758,7 @@
           "6283897344145@s.whatsapp.net": 40,
           "6281223825678@s.whatsapp.net": 1,
           "6285195909177@s.whatsapp.net": 2,
-          "6285725462162@s.whatsapp.net": 1
+          "6285725462162@s.whatsapp.net": 2
         }
       },
       "welcome": false,
@@ -1800,8 +1800,9 @@
   "_promoPlan": {
     "date": "2026-12-13",
     "targetMin": 1231,
-    "sent": false
+    "sent": true
   },
   "responList": [],
-  "_responListMigrated": true
+  "_responListMigrated": true,
+  "_lastPromoAt": 1797168848533
 }
