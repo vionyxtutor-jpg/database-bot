@@ -435,7 +435,7 @@
       "premiumTime": 0
     },
     "6283829962800@s.whatsapp.net": {
-      "exp": 105,
+      "exp": 120,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -445,7 +445,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797120552343,
+      "lastRegen": 1797120877328,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -599,7 +599,10 @@
       "upgrades": {
         "atk": 0,
         "def": 0,
-        "hp": 0
+        "hp": 0,
+        "stamina": 0,
+        "ladang": 0,
+        "kandang": 0
       },
       "skill": null,
       "referalCode": null,
@@ -649,7 +652,39 @@
       "totalMulung": 0,
       "totalCook": 0,
       "premium": false,
-      "premiumTime": 0
+      "premiumTime": 0,
+      "enchants": {
+        "sword": 0,
+        "armor": 0,
+        "pickaxe": 0,
+        "axe": 0,
+        "fishingrod": 0
+      },
+      "ladang": [],
+      "kandang": {},
+      "stocks": {},
+      "achievements": [],
+      "title": "",
+      "guild": "",
+      "rumah": 0,
+      "kendaraan": 0,
+      "towerFloor": 1,
+      "debt": 0,
+      "deposito": {
+        "amount": 0,
+        "matureAt": 0
+      },
+      "hokiCharges": 0,
+      "jailUntil": 0,
+      "loveLevel": 0,
+      "nikahDengan": "",
+      "dailyQuest": {
+        "date": "2026-12-13",
+        "work": 0,
+        "gather": 0,
+        "trade": 0,
+        "claimed": false
+      }
     },
     "120363407956367339@newsletter": {
       "exp": 0,
@@ -1092,13 +1127,13 @@
         "daily": {
           "6285123770809@s.whatsapp.net": 14,
           "6282364197783@s.whatsapp.net": 15,
-          "6283829962800@s.whatsapp.net": 32,
+          "6283829962800@s.whatsapp.net": 36,
           "6282396182871@s.whatsapp.net": 6
         },
         "weekly": {
           "6285123770809@s.whatsapp.net": 14,
           "6282364197783@s.whatsapp.net": 15,
-          "6283829962800@s.whatsapp.net": 32,
+          "6283829962800@s.whatsapp.net": 36,
           "6282396182871@s.whatsapp.net": 6
         }
       },
