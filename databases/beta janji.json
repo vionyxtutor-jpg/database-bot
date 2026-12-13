@@ -1,7 +1,7 @@
 {
   "users": {
     "6285658324897@s.whatsapp.net": {
-      "exp": 20,
+      "exp": 25,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -222,10 +222,10 @@
     "120363415344672563@g.us": {
       "stats": {
         "daily": {
-          "6285658324897@s.whatsapp.net": 3
+          "6285658324897@s.whatsapp.net": 4
         },
         "weekly": {
-          "6285658324897@s.whatsapp.net": 3
+          "6285658324897@s.whatsapp.net": 4
         }
       },
       "welcome": false,
