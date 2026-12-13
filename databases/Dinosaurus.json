@@ -27978,7 +27978,7 @@
       "gameWinsDate": ""
     },
     "628131665959@s.whatsapp.net": {
-      "exp": 385,
+      "exp": 390,
       "level": 1,
       "money": 0,
       "role": "🌱 Pemula",
@@ -72673,7 +72673,7 @@
       "premiumTime": 0
     },
     "6283140168284@s.whatsapp.net": {
-      "exp": 0,
+      "exp": 5,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -72683,7 +72683,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797162066570,
+      "lastRegen": 1797172304966,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -125933,7 +125933,7 @@
           "6285645437323@s.whatsapp.net": 72,
           "6281259552791@s.whatsapp.net": 37,
           "60138475378@s.whatsapp.net": 42,
-          "628131665959@s.whatsapp.net": 827,
+          "628131665959@s.whatsapp.net": 830,
           "6285647404015@s.whatsapp.net": 7,
           "6283136785328@s.whatsapp.net": 743,
           "6285189409462@s.whatsapp.net": 9,
@@ -126137,7 +126137,7 @@
           "6285846469804@s.whatsapp.net": 1,
           "62882016817426@s.whatsapp.net": 5,
           "6283174282558@s.whatsapp.net": 5,
-          "6283140168284@s.whatsapp.net": 5,
+          "6283140168284@s.whatsapp.net": 7,
           "6283865431209@s.whatsapp.net": 16,
           "62895423473344@s.whatsapp.net": 5,
           "6281374640407@s.whatsapp.net": 5,
@@ -126411,7 +126411,7 @@
           "6285645437323@s.whatsapp.net": 72,
           "6281259552791@s.whatsapp.net": 37,
           "60138475378@s.whatsapp.net": 42,
-          "628131665959@s.whatsapp.net": 827,
+          "628131665959@s.whatsapp.net": 830,
           "6285647404015@s.whatsapp.net": 7,
           "6283136785328@s.whatsapp.net": 743,
           "6285189409462@s.whatsapp.net": 9,
@@ -126615,7 +126615,7 @@
           "6285846469804@s.whatsapp.net": 1,
           "62882016817426@s.whatsapp.net": 5,
           "6283174282558@s.whatsapp.net": 5,
-          "6283140168284@s.whatsapp.net": 5,
+          "6283140168284@s.whatsapp.net": 7,
           "6283865431209@s.whatsapp.net": 16,
           "62895423473344@s.whatsapp.net": 5,
           "6281374640407@s.whatsapp.net": 5,
@@ -126836,6 +126836,14 @@
         },
         "6287749101381@s.whatsapp.net": {
           "time": 1797172242132,
+          "reason": "bobo"
+        },
+        "628131665959@s.whatsapp.net": {
+          "time": 1797172295730,
+          "reason": "mu cari user enjela mid"
+        },
+        "6283140168284@s.whatsapp.net": {
+          "time": 1797172334127,
           "reason": "bobo"
         }
       },
