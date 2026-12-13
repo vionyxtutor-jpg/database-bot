@@ -435,17 +435,17 @@
       "premiumTime": 0
     },
     "6283829962800@s.whatsapp.net": {
-      "exp": 416,
-      "level": 1,
-      "role": "🌱 Pemula",
-      "money": 13636,
+      "exp": 449,
+      "level": 2,
+      "role": "🪵 Pengelana",
+      "money": 38892,
       "chip": 0,
       "bank": 0,
-      "health": 200,
-      "maxHealth": 200,
-      "stamina": 300,
-      "maxStamina": 300,
-      "lastRegen": 1797121493124,
+      "health": 205,
+      "maxHealth": 205,
+      "stamina": 310,
+      "maxStamina": 310,
+      "lastRegen": 1797121795406,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -485,7 +485,7 @@
       "lastDuel": 0,
       "lastCrimeAt": 0,
       "crimeBounty": 0,
-      "gameWinsToday": 7,
+      "gameWinsToday": 10,
       "gameWinsDate": "2026-12-13",
       "spacemanActive": false,
       "spacemanBet": 0,
@@ -1127,13 +1127,13 @@
         "daily": {
           "6285123770809@s.whatsapp.net": 14,
           "6282364197783@s.whatsapp.net": 15,
-          "6283829962800@s.whatsapp.net": 97,
+          "6283829962800@s.whatsapp.net": 107,
           "6282396182871@s.whatsapp.net": 17
         },
         "weekly": {
           "6285123770809@s.whatsapp.net": 14,
           "6282364197783@s.whatsapp.net": 15,
-          "6283829962800@s.whatsapp.net": 97,
+          "6283829962800@s.whatsapp.net": 107,
           "6282396182871@s.whatsapp.net": 17
         }
       },
