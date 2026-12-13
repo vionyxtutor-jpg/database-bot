@@ -435,15 +435,15 @@
       "premiumTime": 0
     },
     "6283829962800@s.whatsapp.net": {
-      "exp": 534,
+      "exp": 652,
       "level": 3,
       "role": "🧭 Penjelajah",
-      "money": 113433,
+      "money": 141346,
       "chip": 0,
       "bank": 0,
-      "health": 210,
+      "health": 195,
       "maxHealth": 210,
-      "stamina": 320,
+      "stamina": 275,
       "maxStamina": 320,
       "lastRegen": 1797122442714,
       "sword": 0,
@@ -476,7 +476,7 @@
       "rpgmonthly": 0,
       "rpgyearly": 0,
       "streakdaily": 0,
-      "ngelonte": 0,
+      "ngelonte": 1797122514416,
       "ngewe": 0,
       "ojekk": 1797122402958,
       "nambang": 1797122018942,
@@ -702,7 +702,7 @@
       "nikahDengan": "",
       "dailyQuest": {
         "date": "2026-12-13",
-        "work": 5,
+        "work": 6,
         "gather": 1,
         "trade": 3,
         "claimed": false
@@ -1152,13 +1152,13 @@
         "daily": {
           "6285123770809@s.whatsapp.net": 14,
           "6282364197783@s.whatsapp.net": 16,
-          "6283829962800@s.whatsapp.net": 137,
+          "6283829962800@s.whatsapp.net": 141,
           "6282396182871@s.whatsapp.net": 17
         },
         "weekly": {
           "6285123770809@s.whatsapp.net": 14,
           "6282364197783@s.whatsapp.net": 16,
-          "6283829962800@s.whatsapp.net": 137,
+          "6283829962800@s.whatsapp.net": 141,
           "6282396182871@s.whatsapp.net": 17
         }
       },
