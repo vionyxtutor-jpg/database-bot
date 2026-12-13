@@ -17466,7 +17466,7 @@
       "gameWinsDate": ""
     },
     "6282317951263@s.whatsapp.net": {
-      "exp": 245,
+      "exp": 260,
       "level": 1,
       "money": 0,
       "role": "🌱 Pemula",
@@ -17674,7 +17674,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1797165842149,
+      "lastRegen": 1797168342858,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -20519,7 +20519,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1797167510977,
+      "lastRegen": 1797168336555,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -27978,7 +27978,7 @@
       "gameWinsDate": ""
     },
     "628131665959@s.whatsapp.net": {
-      "exp": 380,
+      "exp": 385,
       "level": 1,
       "money": 0,
       "role": "🌱 Pemula",
@@ -28186,7 +28186,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1797166277249,
+      "lastRegen": 1797168325426,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -124184,7 +124184,7 @@
           "6285940494036@s.whatsapp.net": 31,
           "6287774858759@s.whatsapp.net": 1265,
           "6288211118565@s.whatsapp.net": 685,
-          "6282317951263@s.whatsapp.net": 396,
+          "6282317951263@s.whatsapp.net": 403,
           "6289522380228@s.whatsapp.net": 448,
           "6285233341938@s.whatsapp.net": 41,
           "6285189315937@s.whatsapp.net": 11,
@@ -124197,7 +124197,7 @@
           "6285645437323@s.whatsapp.net": 72,
           "6281259552791@s.whatsapp.net": 37,
           "60138475378@s.whatsapp.net": 42,
-          "628131665959@s.whatsapp.net": 815,
+          "628131665959@s.whatsapp.net": 819,
           "6285647404015@s.whatsapp.net": 7,
           "6283136785328@s.whatsapp.net": 740,
           "6285189409462@s.whatsapp.net": 9,
@@ -124654,7 +124654,7 @@
           "6285940494036@s.whatsapp.net": 31,
           "6287774858759@s.whatsapp.net": 1265,
           "6288211118565@s.whatsapp.net": 685,
-          "6282317951263@s.whatsapp.net": 396,
+          "6282317951263@s.whatsapp.net": 403,
           "6289522380228@s.whatsapp.net": 448,
           "6285233341938@s.whatsapp.net": 41,
           "6285189315937@s.whatsapp.net": 11,
@@ -124667,7 +124667,7 @@
           "6285645437323@s.whatsapp.net": 72,
           "6281259552791@s.whatsapp.net": 37,
           "60138475378@s.whatsapp.net": 42,
-          "628131665959@s.whatsapp.net": 815,
+          "628131665959@s.whatsapp.net": 819,
           "6285647404015@s.whatsapp.net": 7,
           "6283136785328@s.whatsapp.net": 740,
           "6285189409462@s.whatsapp.net": 9,
@@ -125069,12 +125069,7 @@
       "autoclose": true,
       "closeTime": "23:00",
       "openTime": "04:00",
-      "afk": {
-        "628131665959@s.whatsapp.net": {
-          "time": 1797166277255,
-          "reason": "mau sad dulu kejap"
-        }
-      },
+      "afk": {},
       "antisticker": false,
       "antimediapic": false,
       "antimediavid": false,
@@ -125107,7 +125102,7 @@
           "6285752565003@s.whatsapp.net": 24,
           "6285864580922@s.whatsapp.net": 357,
           "6285697454675@s.whatsapp.net": 4,
-          "6282117939486@s.whatsapp.net": 114,
+          "6282117939486@s.whatsapp.net": 115,
           "6285748849506@s.whatsapp.net": 39,
           "628884537313@s.whatsapp.net": 45,
           "6282184014129@s.whatsapp.net": 2,
@@ -125153,7 +125148,7 @@
           "6285752565003@s.whatsapp.net": 24,
           "6285864580922@s.whatsapp.net": 357,
           "6285697454675@s.whatsapp.net": 4,
-          "6282117939486@s.whatsapp.net": 114,
+          "6282117939486@s.whatsapp.net": 115,
           "6285748849506@s.whatsapp.net": 39,
           "628884537313@s.whatsapp.net": 45,
           "6282184014129@s.whatsapp.net": 2,
@@ -125475,6 +125470,18 @@
       "id": "120363409252486784@g.us",
       "key": "p",
       "response": "apa kak",
+      "url": null
+    },
+    {
+      "id": "120363409252486784@g.us",
+      "key": "info",
+      "response": "langsung kirim idr aja kak",
+      "url": null
+    },
+    {
+      "id": "120363409252486784@g.us",
+      "key": "mabar",
+      "response": "langsung kirim idr aja kak",
       "url": null
     }
   ],
