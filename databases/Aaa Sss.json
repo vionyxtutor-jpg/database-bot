@@ -435,15 +435,15 @@
       "premiumTime": 0
     },
     "6283829962800@s.whatsapp.net": {
-      "exp": 723,
+      "exp": 753,
       "level": 2,
       "role": "🪵 Pengelana",
-      "money": 28080,
+      "money": 26580,
       "chip": 0,
       "bank": 0,
       "health": 196,
       "maxHealth": 205,
-      "stamina": 277,
+      "stamina": 269,
       "maxStamina": 310,
       "lastRegen": 1797122135905,
       "sword": 0,
@@ -660,7 +660,29 @@
         "axe": 0,
         "fishingrod": 0
       },
-      "ladang": [],
+      "ladang": [
+        {
+          "crop": "padi",
+          "plantedAt": 1797122232278,
+          "readyAt": 1797124260173,
+          "watered": true,
+          "fertilized": false
+        },
+        {
+          "crop": "padi",
+          "plantedAt": 1797122232278,
+          "readyAt": 1797124260173,
+          "watered": true,
+          "fertilized": false
+        },
+        {
+          "crop": "padi",
+          "plantedAt": 1797122232278,
+          "readyAt": 1797124260173,
+          "watered": true,
+          "fertilized": false
+        }
+      ],
       "kandang": {},
       "stocks": {},
       "achievements": [],
@@ -682,10 +704,10 @@
         "date": "2026-12-13",
         "work": 0,
         "gather": 1,
-        "trade": 2,
+        "trade": 3,
         "claimed": false
       },
-      "bibitpadi": 2
+      "bibitpadi": 0
     },
     "120363407956367339@newsletter": {
       "exp": 0,
@@ -1128,13 +1150,13 @@
         "daily": {
           "6285123770809@s.whatsapp.net": 14,
           "6282364197783@s.whatsapp.net": 15,
-          "6283829962800@s.whatsapp.net": 122,
+          "6283829962800@s.whatsapp.net": 128,
           "6282396182871@s.whatsapp.net": 17
         },
         "weekly": {
           "6285123770809@s.whatsapp.net": 14,
           "6282364197783@s.whatsapp.net": 15,
-          "6283829962800@s.whatsapp.net": 122,
+          "6283829962800@s.whatsapp.net": 128,
           "6282396182871@s.whatsapp.net": 17
         }
       },
