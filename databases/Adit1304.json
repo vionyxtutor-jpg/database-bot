@@ -879,7 +879,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797171484294,
+      "lastRegen": 1797177321732,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -3053,7 +3053,8 @@
           "6282215666772@s.whatsapp.net": 1,
           "6285215545233@s.whatsapp.net": 3,
           "628131798411@s.whatsapp.net": 1,
-          "6288210433195@s.whatsapp.net": 1
+          "6288210433195@s.whatsapp.net": 1,
+          "6283172043272@s.whatsapp.net": 1
         },
         "weekly": {
           "6285641895822@s.whatsapp.net": 4,
@@ -3066,7 +3067,8 @@
           "6282215666772@s.whatsapp.net": 1,
           "6285215545233@s.whatsapp.net": 3,
           "628131798411@s.whatsapp.net": 1,
-          "6288210433195@s.whatsapp.net": 1
+          "6288210433195@s.whatsapp.net": 1,
+          "6283172043272@s.whatsapp.net": 1
         }
       },
       "welcome": false,
@@ -3091,6 +3093,64 @@
     "120363427745230540@g.us": {
       "stats": {
         "daily": {
+          "6283172043272@s.whatsapp.net": 2
+        },
+        "weekly": {
+          "6283172043272@s.whatsapp.net": 2
+        }
+      },
+      "welcome": false,
+      "goodbye": false,
+      "mute": false,
+      "autoclose": false,
+      "closeTime": null,
+      "openTime": null,
+      "afk": {},
+      "antisticker": false,
+      "antimediapic": false,
+      "antimediavid": false,
+      "antivoice": false,
+      "antidocument": false,
+      "antiviewonce": false,
+      "antitoxic": false,
+      "antitagsw": false,
+      "antitagswkick": false,
+      "blacklist": [],
+      "warn": {}
+    },
+    "120363411138156179@g.us": {
+      "stats": {
+        "daily": {
+          "6281292722653@s.whatsapp.net": 1,
+          "6283172043272@s.whatsapp.net": 2
+        },
+        "weekly": {
+          "6281292722653@s.whatsapp.net": 1,
+          "6283172043272@s.whatsapp.net": 2
+        }
+      },
+      "welcome": false,
+      "goodbye": false,
+      "mute": false,
+      "autoclose": false,
+      "closeTime": null,
+      "openTime": null,
+      "afk": {},
+      "antisticker": false,
+      "antimediapic": false,
+      "antimediavid": false,
+      "antivoice": false,
+      "antidocument": false,
+      "antiviewonce": false,
+      "antitoxic": false,
+      "antitagsw": false,
+      "antitagswkick": false,
+      "blacklist": [],
+      "warn": {}
+    },
+    "120363404742944989@g.us": {
+      "stats": {
+        "daily": {
           "6283172043272@s.whatsapp.net": 1
         },
         "weekly": {
@@ -3116,13 +3176,13 @@
       "blacklist": [],
       "warn": {}
     },
-    "120363411138156179@g.us": {
+    "120363424692632311@g.us": {
       "stats": {
         "daily": {
-          "6281292722653@s.whatsapp.net": 1
+          "6283172043272@s.whatsapp.net": 1
         },
         "weekly": {
-          "6281292722653@s.whatsapp.net": 1
+          "6283172043272@s.whatsapp.net": 1
         }
       },
       "welcome": false,
@@ -3167,6 +3227,26 @@
       "all": false
     },
     "120363411138156179@g.us": {
+      "gc": false,
+      "ch": false,
+      "ig": false,
+      "tg": false,
+      "tw": false,
+      "tt": false,
+      "fb": false,
+      "all": false
+    },
+    "120363404742944989@g.us": {
+      "gc": false,
+      "ch": false,
+      "ig": false,
+      "tg": false,
+      "tw": false,
+      "tt": false,
+      "fb": false,
+      "all": false
+    },
+    "120363424692632311@g.us": {
       "gc": false,
       "ch": false,
       "ig": false,
