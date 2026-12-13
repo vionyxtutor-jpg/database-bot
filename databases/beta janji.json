@@ -1,7 +1,7 @@
 {
   "users": {
     "6285658324897@s.whatsapp.net": {
-      "exp": 10,
+      "exp": 15,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -11,7 +11,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797126271121,
+      "lastRegen": 1797126591360,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -218,8 +218,48 @@
       "premiumTime": 0
     }
   },
-  "groups": {},
-  "antilink": {},
+  "groups": {
+    "120363415344672563@g.us": {
+      "stats": {
+        "daily": {
+          "6285658324897@s.whatsapp.net": 2
+        },
+        "weekly": {
+          "6285658324897@s.whatsapp.net": 2
+        }
+      },
+      "welcome": false,
+      "goodbye": false,
+      "mute": false,
+      "autoclose": false,
+      "closeTime": null,
+      "openTime": null,
+      "afk": {},
+      "antisticker": false,
+      "antimediapic": false,
+      "antimediavid": false,
+      "antivoice": false,
+      "antidocument": false,
+      "antiviewonce": false,
+      "antitoxic": false,
+      "antitagsw": false,
+      "antitagswkick": false,
+      "blacklist": [],
+      "warn": {}
+    }
+  },
+  "antilink": {
+    "120363415344672563@g.us": {
+      "gc": false,
+      "ch": false,
+      "ig": false,
+      "tg": false,
+      "tw": false,
+      "tt": false,
+      "fb": false,
+      "all": false
+    }
+  },
   "sewa": [],
   "premium": [],
   "_sewaMigrated": true,
