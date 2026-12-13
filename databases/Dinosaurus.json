@@ -125883,7 +125883,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797176091142,
+      "lastRegen": 1797176451071,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -126100,7 +126100,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797176104305,
+      "lastRegen": 1797176447462,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -126476,16 +126476,16 @@
         "daily": {
           "6285755536055@s.whatsapp.net": 91,
           "6282135318890@s.whatsapp.net": 148,
-          "6285181559490@s.whatsapp.net": 63,
+          "6285181559490@s.whatsapp.net": 64,
           "6289674143020@s.whatsapp.net": 97,
-          "6281385283687@s.whatsapp.net": 180
+          "6281385283687@s.whatsapp.net": 181
         },
         "weekly": {
           "6285755536055@s.whatsapp.net": 91,
           "6282135318890@s.whatsapp.net": 148,
-          "6285181559490@s.whatsapp.net": 63,
+          "6285181559490@s.whatsapp.net": 64,
           "6289674143020@s.whatsapp.net": 97,
-          "6281385283687@s.whatsapp.net": 180
+          "6281385283687@s.whatsapp.net": 181
         }
       },
       "welcome": false,
@@ -126987,8 +126987,8 @@
           "6285133119866@s.whatsapp.net": 16,
           "6281410605166@s.whatsapp.net": 9,
           "6285706043948@s.whatsapp.net": 1,
-          "6287815306174@s.whatsapp.net": 1,
-          "628562757578@s.whatsapp.net": 1
+          "6287815306174@s.whatsapp.net": 2,
+          "628562757578@s.whatsapp.net": 2
         },
         "weekly": {
           "62895359645055@s.whatsapp.net": 6,
@@ -127468,8 +127468,8 @@
           "6285133119866@s.whatsapp.net": 16,
           "6281410605166@s.whatsapp.net": 9,
           "6285706043948@s.whatsapp.net": 1,
-          "6287815306174@s.whatsapp.net": 1,
-          "628562757578@s.whatsapp.net": 1
+          "6287815306174@s.whatsapp.net": 2,
+          "628562757578@s.whatsapp.net": 2
         }
       },
       "welcome": true,
