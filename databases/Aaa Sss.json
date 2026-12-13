@@ -218,7 +218,7 @@
       "premiumTime": 0
     },
     "6282364197783@s.whatsapp.net": {
-      "exp": 5,
+      "exp": 15,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -435,7 +435,7 @@
       "premiumTime": 0
     },
     "6283829962800@s.whatsapp.net": {
-      "exp": 60,
+      "exp": 75,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -874,13 +874,13 @@
       "stats": {
         "daily": {
           "6285123770809@s.whatsapp.net": 14,
-          "6282364197783@s.whatsapp.net": 8,
-          "6283829962800@s.whatsapp.net": 18
+          "6282364197783@s.whatsapp.net": 11,
+          "6283829962800@s.whatsapp.net": 22
         },
         "weekly": {
           "6285123770809@s.whatsapp.net": 14,
-          "6282364197783@s.whatsapp.net": 8,
-          "6283829962800@s.whatsapp.net": 18
+          "6282364197783@s.whatsapp.net": 11,
+          "6283829962800@s.whatsapp.net": 22
         }
       },
       "welcome": true,
@@ -902,7 +902,8 @@
       "blacklist": [],
       "warn": {},
       "welcomeText": "𝐖𝐄𝐋𝐂𝐎𝐌𝐄 𝐓𝐎 𝐒𝐀𝐍𝐓𝐀𝐘 𝐀𝐑𝐄𝐀\n\n• 𝐈𝐍𝐓𝐑𝐎\n________________________\n𝐍𝐀𝐌𝐀 :\n𝐍𝐈𝐂𝐊𝐍𝐀𝐌𝐄 :\n𝐔𝐌𝐔𝐑 :\n𝐀𝐒𝐊𝐎𝐓 :\n𝐆𝐄𝐍𝐃𝐄𝐑 :\n________________________\n\n• 𝐒𝐄𝐌𝐎𝐆𝐀 𝐁𝐄𝐓𝐀𝐇 𝐃𝐈 𝐒𝐀𝐍𝐓𝐀𝐘 𝐀𝐑𝐄𝐀\n\n• 📍𝐖𝐀𝐉𝐈𝐁 𝐁𝐀𝐂𝐀 𝐃𝐄𝐊𝐒 𝐘𝐀𝐇📍",
-      "byeText": "SEMOGA TENANG DI ALAM SANA"
+      "byeText": "SEMOGA TENANG DI ALAM SANA",
+      "welcomeStyle": 2
     }
   },
   "antilink": {
