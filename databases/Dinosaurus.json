@@ -1,7 +1,7 @@
 {
   "users": {
     "6282135318890@s.whatsapp.net": {
-      "exp": 35018,
+      "exp": 35033,
       "level": 36,
       "money": 11005203,
       "role": "🌙 Penjaga Malam",
@@ -212,7 +212,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1797147959395,
+      "lastRegen": 1797148319778,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -464,7 +464,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1797146607612,
+      "lastRegen": 1797148364178,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -119143,8 +119143,8 @@
     "120363427213259333@g.us": {
       "stats": {
         "daily": {
-          "6282135318890@s.whatsapp.net": 609,
-          "6285123721601@s.whatsapp.net": 1440,
+          "6282135318890@s.whatsapp.net": 613,
+          "6285123721601@s.whatsapp.net": 1441,
           "6289676902300@s.whatsapp.net": 107,
           "6285147519536@s.whatsapp.net": 136,
           "6285138665779@s.whatsapp.net": 153,
@@ -119154,8 +119154,8 @@
           "6285602531403@s.whatsapp.net": 6
         },
         "weekly": {
-          "6282135318890@s.whatsapp.net": 609,
-          "6285123721601@s.whatsapp.net": 1440,
+          "6282135318890@s.whatsapp.net": 613,
+          "6285123721601@s.whatsapp.net": 1441,
           "6289676902300@s.whatsapp.net": 107,
           "6285147519536@s.whatsapp.net": 136,
           "6285138665779@s.whatsapp.net": 153,
@@ -119183,7 +119183,7 @@
       "antitagswkick": false,
       "blacklist": [],
       "warn": {},
-      "welcomeStyle": 1
+      "welcomeStyle": 2
     },
     "120363193693403408@g.us": {
       "stats": {
@@ -119761,7 +119761,7 @@
           "6289530417059@s.whatsapp.net": 10,
           "6281944612989@s.whatsapp.net": 37,
           "6283128297730@s.whatsapp.net": 1,
-          "6283191691610@s.whatsapp.net": 68,
+          "6283191691610@s.whatsapp.net": 67,
           "6285765301899@s.whatsapp.net": 1,
           "6285773323397@s.whatsapp.net": 120,
           "6289507959905@s.whatsapp.net": 35,
@@ -120212,7 +120212,7 @@
           "6289530417059@s.whatsapp.net": 10,
           "6281944612989@s.whatsapp.net": 37,
           "6283128297730@s.whatsapp.net": 1,
-          "6283191691610@s.whatsapp.net": 68,
+          "6283191691610@s.whatsapp.net": 67,
           "6285765301899@s.whatsapp.net": 1,
           "6285773323397@s.whatsapp.net": 120,
           "6289507959905@s.whatsapp.net": 35,
