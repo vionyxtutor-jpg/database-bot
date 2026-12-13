@@ -28186,7 +28186,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1797169537875,
+      "lastRegen": 1797172023789,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -28629,7 +28629,7 @@
       "gameWinsDate": ""
     },
     "6283136785328@s.whatsapp.net": {
-      "exp": 0,
+      "exp": 5,
       "level": 1,
       "money": 0,
       "role": "🌱 Pemula",
@@ -28837,7 +28837,7 @@
       "totalCook": 0,
       "premium": false,
       "premiumTime": 0,
-      "lastRegen": 1797168586905,
+      "lastRegen": 1797172039304,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -125933,9 +125933,9 @@
           "6285645437323@s.whatsapp.net": 72,
           "6281259552791@s.whatsapp.net": 37,
           "60138475378@s.whatsapp.net": 42,
-          "628131665959@s.whatsapp.net": 823,
+          "628131665959@s.whatsapp.net": 825,
           "6285647404015@s.whatsapp.net": 7,
-          "6283136785328@s.whatsapp.net": 741,
+          "6283136785328@s.whatsapp.net": 743,
           "6285189409462@s.whatsapp.net": 9,
           "6282233138236@s.whatsapp.net": 34,
           "628197524116@s.whatsapp.net": 47,
@@ -126411,9 +126411,9 @@
           "6285645437323@s.whatsapp.net": 72,
           "6281259552791@s.whatsapp.net": 37,
           "60138475378@s.whatsapp.net": 42,
-          "628131665959@s.whatsapp.net": 823,
+          "628131665959@s.whatsapp.net": 825,
           "6285647404015@s.whatsapp.net": 7,
-          "6283136785328@s.whatsapp.net": 741,
+          "6283136785328@s.whatsapp.net": 743,
           "6285189409462@s.whatsapp.net": 9,
           "6282233138236@s.whatsapp.net": 34,
           "628197524116@s.whatsapp.net": 47,
@@ -126829,6 +126829,10 @@
         "6283891941480@s.whatsapp.net": {
           "time": 1797171697828,
           "reason": "ngepunk"
+        },
+        "6283136785328@s.whatsapp.net": {
+          "time": 1797172052163,
+          "reason": "ngaji"
         }
       },
       "antisticker": false,
