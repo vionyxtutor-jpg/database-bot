@@ -1,7 +1,7 @@
 {
   "users": {
     "6285126220709@s.whatsapp.net": {
-      "exp": 125,
+      "exp": 130,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -2171,7 +2171,7 @@
       "premiumTime": 0
     },
     "6285607377513@s.whatsapp.net": {
-      "exp": 65,
+      "exp": 70,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -2181,7 +2181,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797129995761,
+      "lastRegen": 1797130322601,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -2388,7 +2388,7 @@
       "premiumTime": 0
     },
     "6283130206532@s.whatsapp.net": {
-      "exp": 15,
+      "exp": 20,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -2398,7 +2398,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797129983151,
+      "lastRegen": 1797130305276,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -2679,19 +2679,19 @@
         "daily": {
           "6285823042221@s.whatsapp.net": 3,
           "628984582474@s.whatsapp.net": 11,
-          "6285126220709@s.whatsapp.net": 37,
+          "6285126220709@s.whatsapp.net": 40,
           "6285151203890@s.whatsapp.net": 4,
-          "6285607377513@s.whatsapp.net": 30,
-          "6283130206532@s.whatsapp.net": 10,
+          "6285607377513@s.whatsapp.net": 32,
+          "6283130206532@s.whatsapp.net": 11,
           "6283144265983@s.whatsapp.net": 2
         },
         "weekly": {
           "6285823042221@s.whatsapp.net": 3,
           "628984582474@s.whatsapp.net": 11,
-          "6285126220709@s.whatsapp.net": 37,
+          "6285126220709@s.whatsapp.net": 40,
           "6285151203890@s.whatsapp.net": 4,
-          "6285607377513@s.whatsapp.net": 30,
-          "6283130206532@s.whatsapp.net": 10,
+          "6285607377513@s.whatsapp.net": 32,
+          "6283130206532@s.whatsapp.net": 11,
           "6283144265983@s.whatsapp.net": 2
         }
       },
