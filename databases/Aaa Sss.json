@@ -218,7 +218,7 @@
       "premiumTime": 0
     },
     "6282364197783@s.whatsapp.net": {
-      "exp": 45,
+      "exp": 50,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -435,7 +435,7 @@
       "premiumTime": 0
     },
     "6283829962800@s.whatsapp.net": {
-      "exp": 941,
+      "exp": 946,
       "level": 3,
       "role": "🧭 Penjelajah",
       "money": 139230,
@@ -443,9 +443,9 @@
       "bank": 0,
       "health": 210,
       "maxHealth": 210,
-      "stamina": 291,
+      "stamina": 293,
       "maxStamina": 320,
-      "lastRegen": 1797123149547,
+      "lastRegen": 1797123492888,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -1175,14 +1175,14 @@
       "stats": {
         "daily": {
           "6285123770809@s.whatsapp.net": 14,
-          "6282364197783@s.whatsapp.net": 23,
-          "6283829962800@s.whatsapp.net": 168,
+          "6282364197783@s.whatsapp.net": 24,
+          "6283829962800@s.whatsapp.net": 170,
           "6282396182871@s.whatsapp.net": 17
         },
         "weekly": {
           "6285123770809@s.whatsapp.net": 14,
-          "6282364197783@s.whatsapp.net": 23,
-          "6283829962800@s.whatsapp.net": 168,
+          "6282364197783@s.whatsapp.net": 24,
+          "6283829962800@s.whatsapp.net": 170,
           "6282396182871@s.whatsapp.net": 17
         }
       },
