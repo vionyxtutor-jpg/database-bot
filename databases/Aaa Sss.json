@@ -218,7 +218,7 @@
       "premiumTime": 0
     },
     "6282364197783@s.whatsapp.net": {
-      "exp": 0,
+      "exp": 5,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -874,13 +874,13 @@
       "stats": {
         "daily": {
           "6285123770809@s.whatsapp.net": 14,
-          "6282364197783@s.whatsapp.net": 2,
-          "6283829962800@s.whatsapp.net": 15
+          "6282364197783@s.whatsapp.net": 8,
+          "6283829962800@s.whatsapp.net": 18
         },
         "weekly": {
           "6285123770809@s.whatsapp.net": 14,
-          "6282364197783@s.whatsapp.net": 2,
-          "6283829962800@s.whatsapp.net": 15
+          "6282364197783@s.whatsapp.net": 8,
+          "6283829962800@s.whatsapp.net": 18
         }
       },
       "welcome": true,
