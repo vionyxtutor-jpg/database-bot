@@ -869,7 +869,7 @@
       "premiumTime": 0
     },
     "6283897344145@s.whatsapp.net": {
-      "exp": 170,
+      "exp": 175,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -1962,7 +1962,7 @@
           "6283831640068@s.whatsapp.net": 76,
           "6283164497956@s.whatsapp.net": 20,
           "6285972501829@s.whatsapp.net": 4,
-          "6283897344145@s.whatsapp.net": 78,
+          "6283897344145@s.whatsapp.net": 79,
           "6281223825678@s.whatsapp.net": 1,
           "6285195909177@s.whatsapp.net": 2,
           "6285725462162@s.whatsapp.net": 18,
@@ -1973,7 +1973,7 @@
           "6283831640068@s.whatsapp.net": 76,
           "6283164497956@s.whatsapp.net": 20,
           "6285972501829@s.whatsapp.net": 4,
-          "6283897344145@s.whatsapp.net": 78,
+          "6283897344145@s.whatsapp.net": 79,
           "6281223825678@s.whatsapp.net": 1,
           "6285195909177@s.whatsapp.net": 2,
           "6285725462162@s.whatsapp.net": 18,
@@ -1999,7 +1999,8 @@
       "blacklist": [],
       "warn": {},
       "welcomeText": "HALO! WELCOME TO NEVERNEXS` betah betah disini ye, jangan bisu, wajib nimbrung, btw intro @user\nNAMA :\nUMUR :\nASAL :\nID/NICKNAME FF :\n\nUTAMAIN BACA @desk DULU‼️",
-      "welcomeStyle": 2
+      "welcomeStyle": 2,
+      "byeText": "selamat tinggal @user"
     }
   },
   "antilink": {
