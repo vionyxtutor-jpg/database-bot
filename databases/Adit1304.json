@@ -6699,16 +6699,18 @@
     "120363433707767612@g.us": {
       "stats": {
         "daily": {
-          "6289672034904@s.whatsapp.net": 9,
+          "6289672034904@s.whatsapp.net": 13,
           "62895403070882@s.whatsapp.net": 9,
-          "6285966689045@s.whatsapp.net": 4,
-          "62895622954229@s.whatsapp.net": 3
+          "6285966689045@s.whatsapp.net": 5,
+          "62895622954229@s.whatsapp.net": 3,
+          "6282322238126@s.whatsapp.net": 1
         },
         "weekly": {
-          "6289672034904@s.whatsapp.net": 9,
+          "6289672034904@s.whatsapp.net": 13,
           "62895403070882@s.whatsapp.net": 9,
-          "6285966689045@s.whatsapp.net": 4,
-          "62895622954229@s.whatsapp.net": 3
+          "6285966689045@s.whatsapp.net": 5,
+          "62895622954229@s.whatsapp.net": 3,
+          "6282322238126@s.whatsapp.net": 1
         }
       },
       "welcome": false,
