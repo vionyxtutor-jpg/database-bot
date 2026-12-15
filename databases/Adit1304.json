@@ -6482,12 +6482,14 @@
     "120363433707767612@g.us": {
       "stats": {
         "daily": {
-          "6289672034904@s.whatsapp.net": 1,
-          "62895403070882@s.whatsapp.net": 2
+          "6289672034904@s.whatsapp.net": 4,
+          "62895403070882@s.whatsapp.net": 9,
+          "6285966689045@s.whatsapp.net": 2
         },
         "weekly": {
-          "6289672034904@s.whatsapp.net": 1,
-          "62895403070882@s.whatsapp.net": 2
+          "6289672034904@s.whatsapp.net": 4,
+          "62895403070882@s.whatsapp.net": 9,
+          "6285966689045@s.whatsapp.net": 2
         }
       },
       "welcome": false,
