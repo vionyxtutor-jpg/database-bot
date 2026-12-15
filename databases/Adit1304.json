@@ -7019,9 +7019,9 @@
   "responList": [],
   "_responListMigrated": true,
   "_promoPlan": {
-    "date": "2026-12-15",
-    "targetMin": 831,
-    "sent": true
+    "date": "2026-12-16",
+    "targetMin": 501,
+    "sent": false
   },
   "_lastPromoAt": 1797321614379
 }
