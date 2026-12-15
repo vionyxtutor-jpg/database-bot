@@ -1,7 +1,7 @@
 {
   "users": {
     "6285746507535@s.whatsapp.net": {
-      "exp": 50,
+      "exp": 55,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -11,7 +11,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797341619550,
+      "lastRegen": 1797341921597,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -228,7 +228,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797341324583,
+      "lastRegen": 1797341949191,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -435,7 +435,7 @@
       "premiumTime": 0
     },
     "6283164497956@s.whatsapp.net": {
-      "exp": 40,
+      "exp": 50,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -445,7 +445,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797341535120,
+      "lastRegen": 1797341877517,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -2392,9 +2392,9 @@
     "120363414842395390@g.us": {
       "stats": {
         "daily": {
-          "6285746507535@s.whatsapp.net": 110,
-          "6283831640068@s.whatsapp.net": 90,
-          "6283164497956@s.whatsapp.net": 35,
+          "6285746507535@s.whatsapp.net": 124,
+          "6283831640068@s.whatsapp.net": 92,
+          "6283164497956@s.whatsapp.net": 49,
           "6285972501829@s.whatsapp.net": 4,
           "6283897344145@s.whatsapp.net": 81,
           "6281223825678@s.whatsapp.net": 3,
@@ -2405,9 +2405,9 @@
           "6283870073327@s.whatsapp.net": 9
         },
         "weekly": {
-          "6285746507535@s.whatsapp.net": 110,
-          "6283831640068@s.whatsapp.net": 90,
-          "6283164497956@s.whatsapp.net": 35,
+          "6285746507535@s.whatsapp.net": 124,
+          "6283831640068@s.whatsapp.net": 92,
+          "6283164497956@s.whatsapp.net": 49,
           "6285972501829@s.whatsapp.net": 4,
           "6283897344145@s.whatsapp.net": 81,
           "6281223825678@s.whatsapp.net": 3,
