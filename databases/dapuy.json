@@ -1,7 +1,7 @@
 {
   "users": {
     "6285126220709@s.whatsapp.net": {
-      "exp": 215,
+      "exp": 220,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -11,7 +11,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797204661444,
+      "lastRegen": 1797386702503,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -1747,7 +1747,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797172366985,
+      "lastRegen": 1797386707698,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -1964,7 +1964,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797172367391,
+      "lastRegen": 1797386702941,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -3833,9 +3833,9 @@
       "stats": {
         "daily": {
           "6285823042221@s.whatsapp.net": 56,
-          "628984582474@s.whatsapp.net": 148,
-          "6285126220709@s.whatsapp.net": 121,
-          "6285151203890@s.whatsapp.net": 348,
+          "628984582474@s.whatsapp.net": 149,
+          "6285126220709@s.whatsapp.net": 122,
+          "6285151203890@s.whatsapp.net": 349,
           "6285607377513@s.whatsapp.net": 733,
           "6283130206532@s.whatsapp.net": 356,
           "6283144265983@s.whatsapp.net": 8,
@@ -3847,9 +3847,9 @@
         },
         "weekly": {
           "6285823042221@s.whatsapp.net": 56,
-          "628984582474@s.whatsapp.net": 148,
-          "6285126220709@s.whatsapp.net": 121,
-          "6285151203890@s.whatsapp.net": 348,
+          "628984582474@s.whatsapp.net": 149,
+          "6285126220709@s.whatsapp.net": 122,
+          "6285151203890@s.whatsapp.net": 349,
           "6285607377513@s.whatsapp.net": 733,
           "6283130206532@s.whatsapp.net": 356,
           "6283144265983@s.whatsapp.net": 8,
@@ -3917,8 +3917,8 @@
   "_sewaMigrated": true,
   "_premiumMigrated": true,
   "_promoPlan": {
-    "date": "2026-12-14",
-    "targetMin": 761,
+    "date": "2026-12-16",
+    "targetMin": 1144,
     "sent": false
   },
   "responList": [
