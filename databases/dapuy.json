@@ -9281,7 +9281,7 @@
   "_promoPlan": {
     "date": "2026-12-16",
     "targetMin": 1144,
-    "sent": false
+    "sent": true
   },
   "responList": [
     {
@@ -9310,5 +9310,5 @@
     }
   ],
   "_responListMigrated": true,
-  "_lastPromoAt": 1797125051047
+  "_lastPromoAt": 1797422871023
 }
