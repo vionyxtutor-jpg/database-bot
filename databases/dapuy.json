@@ -1565,7 +1565,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797205054221,
+      "lastRegen": 1797388108838,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -4987,7 +4987,7 @@
     "120363429534141450@g.us": {
       "stats": {
         "daily": {
-          "6285823042221@s.whatsapp.net": 56,
+          "6285823042221@s.whatsapp.net": 57,
           "628984582474@s.whatsapp.net": 176,
           "6285126220709@s.whatsapp.net": 178,
           "6285151203890@s.whatsapp.net": 366,
@@ -4999,10 +4999,10 @@
           "6283143903239@s.whatsapp.net": 106,
           "6285134591727@s.whatsapp.net": 4,
           "380987851392@s.whatsapp.net": 1,
-          "6285780136549@s.whatsapp.net": 11
+          "6285780136549@s.whatsapp.net": 13
         },
         "weekly": {
-          "6285823042221@s.whatsapp.net": 56,
+          "6285823042221@s.whatsapp.net": 57,
           "628984582474@s.whatsapp.net": 176,
           "6285126220709@s.whatsapp.net": 178,
           "6285151203890@s.whatsapp.net": 366,
@@ -5014,7 +5014,7 @@
           "6283143903239@s.whatsapp.net": 106,
           "6285134591727@s.whatsapp.net": 4,
           "380987851392@s.whatsapp.net": 1,
-          "6285780136549@s.whatsapp.net": 11
+          "6285780136549@s.whatsapp.net": 13
         }
       },
       "welcome": false,
