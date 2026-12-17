@@ -19139,9 +19139,9 @@
   "_sewaMigrated": true,
   "_premiumMigrated": true,
   "_promoPlan": {
-    "date": "2026-12-17",
-    "targetMin": 1301,
-    "sent": true
+    "date": "2026-12-18",
+    "targetMin": 1001,
+    "sent": false
   },
   "responList": [
     {
