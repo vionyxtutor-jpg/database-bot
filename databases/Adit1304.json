@@ -5870,7 +5870,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797328968143,
+      "lastRegen": 1797529946429,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -7324,12 +7324,14 @@
         "daily": {
           "6283172043272@s.whatsapp.net": 12,
           "6282252794170@s.whatsapp.net": 1,
-          "6283153029710@s.whatsapp.net": 1
+          "6283153029710@s.whatsapp.net": 1,
+          "6289672034904@s.whatsapp.net": 2
         },
         "weekly": {
           "6283172043272@s.whatsapp.net": 12,
           "6282252794170@s.whatsapp.net": 1,
-          "6283153029710@s.whatsapp.net": 1
+          "6283153029710@s.whatsapp.net": 1,
+          "6289672034904@s.whatsapp.net": 2
         }
       },
       "welcome": false,
