@@ -12510,7 +12510,7 @@
       "premiumTime": 0
     },
     "6285191796985@s.whatsapp.net": {
-      "exp": 0,
+      "exp": 5,
       "level": 1,
       "role": "🌱 Pemula",
       "money": 10000,
@@ -12520,7 +12520,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1797487505691,
+      "lastRegen": 1797618345996,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -22004,7 +22004,7 @@
           "6283850541659@s.whatsapp.net": 4,
           "6283198182957@s.whatsapp.net": 2,
           "6285656216836@s.whatsapp.net": 2,
-          "6285191796985@s.whatsapp.net": 2,
+          "6285191796985@s.whatsapp.net": 3,
           "6283867260775@s.whatsapp.net": 3,
           "6287854871157@s.whatsapp.net": 2,
           "6283151267699@s.whatsapp.net": 2,
@@ -22088,7 +22088,7 @@
           "6283850541659@s.whatsapp.net": 4,
           "6283198182957@s.whatsapp.net": 2,
           "6285656216836@s.whatsapp.net": 2,
-          "6285191796985@s.whatsapp.net": 2,
+          "6285191796985@s.whatsapp.net": 3,
           "6283867260775@s.whatsapp.net": 3,
           "6287854871157@s.whatsapp.net": 2,
           "6283151267699@s.whatsapp.net": 2,
@@ -22139,7 +22139,12 @@
       "autoclose": false,
       "closeTime": null,
       "openTime": null,
-      "afk": {},
+      "afk": {
+        "6285191796985@s.whatsapp.net": {
+          "time": 1797618346015,
+          "reason": "mau tidur"
+        }
+      },
       "antisticker": false,
       "antimediapic": false,
       "antimediavid": false,
