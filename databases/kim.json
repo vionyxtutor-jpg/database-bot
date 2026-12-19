@@ -1478,7 +1478,7 @@
       "chip": 0,
       "maxHealth": 200,
       "maxStamina": 300,
-      "lastRegen": 1797667618093,
+      "lastRegen": 1797668468426,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -1969,10 +1969,10 @@
     "120363432007635837@g.us": {
       "stats": {
         "daily": {
-          "6289676902300@s.whatsapp.net": 10
+          "6289676902300@s.whatsapp.net": 11
         },
         "weekly": {
-          "6289676902300@s.whatsapp.net": 10
+          "6289676902300@s.whatsapp.net": 11
         }
       },
       "welcome": false,
