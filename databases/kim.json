@@ -1478,7 +1478,7 @@
       "chip": 0,
       "maxHealth": 200,
       "maxStamina": 300,
-      "lastRegen": 1797645551676,
+      "lastRegen": 1797667618093,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -1969,10 +1969,10 @@
     "120363432007635837@g.us": {
       "stats": {
         "daily": {
-          "6289676902300@s.whatsapp.net": 9
+          "6289676902300@s.whatsapp.net": 10
         },
         "weekly": {
-          "6289676902300@s.whatsapp.net": 9
+          "6289676902300@s.whatsapp.net": 10
         }
       },
       "welcome": false,
@@ -2020,5 +2020,7 @@
   "sewa": [],
   "_sewaMigrated": true,
   "premium": [],
-  "_premiumMigrated": true
+  "_premiumMigrated": true,
+  "responList": [],
+  "_responListMigrated": true
 }
