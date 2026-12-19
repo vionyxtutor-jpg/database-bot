@@ -1318,7 +1318,7 @@
       "registered": false,
       "registeredAt": 0,
       "level": 0,
-      "exp": 30,
+      "exp": 40,
       "money": 0,
       "lastClaim": 0,
       "lastDaily": 0,
@@ -1478,7 +1478,7 @@
       "chip": 0,
       "maxHealth": 200,
       "maxStamina": 300,
-      "lastRegen": 1797645239031,
+      "lastRegen": 1797645551676,
       "lastDungeon": 0,
       "lastDuel": 0,
       "lastCrimeAt": 0,
@@ -1969,10 +1969,10 @@
     "120363432007635837@g.us": {
       "stats": {
         "daily": {
-          "6289676902300@s.whatsapp.net": 7
+          "6289676902300@s.whatsapp.net": 9
         },
         "weekly": {
-          "6289676902300@s.whatsapp.net": 7
+          "6289676902300@s.whatsapp.net": 9
         }
       },
       "welcome": false,
