@@ -24828,9 +24828,9 @@
   "_sewaMigrated": true,
   "_premiumMigrated": true,
   "_promoPlan": {
-    "date": "2026-12-19",
-    "targetMin": 585,
-    "sent": true
+    "date": "2026-12-20",
+    "targetMin": 578,
+    "sent": false
   },
   "responList": [
     {
