@@ -1318,7 +1318,7 @@
       "registered": false,
       "registeredAt": 0,
       "level": 0,
-      "exp": 10,
+      "exp": 30,
       "money": 0,
       "lastClaim": 0,
       "lastDaily": 0,
@@ -1969,10 +1969,10 @@
     "120363432007635837@g.us": {
       "stats": {
         "daily": {
-          "6289676902300@s.whatsapp.net": 3
+          "6289676902300@s.whatsapp.net": 7
         },
         "weekly": {
-          "6289676902300@s.whatsapp.net": 3
+          "6289676902300@s.whatsapp.net": 7
         }
       },
       "welcome": false,
