@@ -7461,7 +7461,7 @@
   "_promoPlan": {
     "date": "2026-12-21",
     "targetMin": 995,
-    "sent": false
+    "sent": true
   },
-  "_lastPromoAt": 1797763524906
+  "_lastPromoAt": 1797845730071
 }
