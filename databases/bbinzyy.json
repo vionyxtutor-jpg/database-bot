@@ -1747,7 +1747,7 @@
       "maxHealth": 200,
       "stamina": 300,
       "maxStamina": 300,
-      "lastRegen": 1798800540366,
+      "lastRegen": 1798801065160,
       "sword": 0,
       "sworddurability": 0,
       "armor": 0,
@@ -2183,7 +2183,7 @@
           "6285770460702@s.whatsapp.net": 1,
           "6285718211953@s.whatsapp.net": 1,
           "6287791226862@s.whatsapp.net": 1,
-          "6288231186583@s.whatsapp.net": 2,
+          "6288231186583@s.whatsapp.net": 3,
           "62895393995840@s.whatsapp.net": 1
         },
         "weekly": {
@@ -2195,7 +2195,7 @@
           "6285770460702@s.whatsapp.net": 1,
           "6285718211953@s.whatsapp.net": 1,
           "6287791226862@s.whatsapp.net": 1,
-          "6288231186583@s.whatsapp.net": 2,
+          "6288231186583@s.whatsapp.net": 3,
           "62895393995840@s.whatsapp.net": 1
         }
       },
@@ -2238,6 +2238,7 @@
   "_promoPlan": {
     "date": "2027-01-01",
     "targetMin": 1077,
-    "sent": false
-  }
+    "sent": true
+  },
+  "_lastPromoAt": 1798801042308
 }
